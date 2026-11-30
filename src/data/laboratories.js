@@ -11,6 +11,7 @@ import SailResearchImage from "../assets/images/research_labs/sail-research.webp
 import HeiResearchImage from "../assets/images/research_labs/hei-research.webp";
 import IknowResearchImage from "../assets/images/research_labs/iknow-research.webp";
 import LamdaResearchImage from "../assets/images/research_labs/lamda-research.webp";
+import BomResearchImage from "../assets/images/research_labs/bom-research.webp";
 import LamdaHomeResearchImage from "../assets/images/home_research/data-centric-trustworthy-ai.webp";
 
 export const LABORATORIES = [
@@ -244,5 +245,59 @@ export const LABORATORIES = [
         ],
         homeResearchImage: LamdaHomeResearchImage,
         researchImage: LamdaResearchImage,
+    },
+    {
+        key: "bom",
+        shortName: "BOM Lab",
+        name: "Body, Object, and Motion Lab",
+        heroTitle: "Body, Object & Motion",
+        summary:
+            "Efficient algorithms for robot learning and high-dimensional computer vision: dexterous hand policies, 3D and 4D reconstruction, and video motion estimation.",
+        heroSummary:
+            "Robot learning and 3D vision for bodies, objects, and motion.",
+        topics: [
+            "Dexterous Manipulation",
+            "3D/4D Reconstruction",
+            "Motion Estimation",
+        ],
+        href: "https://bom.ajou.ac.kr/",
+        researchTitle: "Robot Learning & 3D Vision",
+        researchSummary:
+            "Dexterous robot hands, 3D and 4D reconstruction, and point tracking and forecasting in video.",
+        researchDescription:
+            "We build efficient algorithms for robot learning and high-dimensional computer vision, from dexterous hand policies learned from human demonstrations to 3D and 4D reconstruction and video motion estimation.",
+        themes: [
+            "Dexterous Manipulation",
+            "3D/4D Reconstruction",
+            "Motion Estimation",
+        ],
+        researchDetails: [
+            {
+                title: "Body: Dexterous Manipulation",
+                items: [
+                    "Robot Learning",
+                    "Imitation Learning",
+                    "Data Augmentation",
+                ],
+            },
+            {
+                title: "Object: 3D and 4D Reconstruction",
+                items: [
+                    "Multi-view Geometry",
+                    "4D Reconstruction",
+                    "Neural Rendering",
+                ],
+            },
+            {
+                title: "Motion: Tracking and Forecasting",
+                items: [
+                    "Point Tracking",
+                    "Trajectory Forecasting",
+                    "Efficient Inference",
+                ],
+            },
+        ],
+        homeResearchImage: EmbodiedIntelligenceImage,
+        researchImage: BomResearchImage,
     },
 ];

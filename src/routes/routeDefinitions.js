@@ -28,14 +28,14 @@ export const ROUTE_DEFINITIONS = [
         tabKey: "home",
         title: "",
         description:
-            "Ajou Artificial Intelligence Group — five laboratories, one research community.",
+            "Ajou Artificial Intelligence Group — many laboratories, one research community.",
     },
     {
         path: "/news",
         tabKey: "news",
         title: "News",
         description:
-            "Publication announcements and updates from the five Ajou Artificial Intelligence Group laboratories.",
+            "Publication announcements and updates from the Ajou Artificial Intelligence Group laboratories.",
     },
     {
         path: "/research",
@@ -50,7 +50,7 @@ export const ROUTE_DEFINITIONS = [
         tabKey: "lab",
         title: "Laboratories",
         description:
-            "The five laboratories and faculty of the Ajou Artificial Intelligence Group.",
+            "The laboratories and faculty of the Ajou Artificial Intelligence Group.",
     },
     {
         path: "/apply",
@@ -78,7 +78,7 @@ export const ROUTE_DEFINITIONS = [
         tabKey: "photo",
         title: "Photos",
         description:
-            "Photos from workshops, seminars, and joint activities of the five Ajou Artificial Intelligence Group laboratories.",
+            "Photos from workshops, seminars, and joint activities of the Ajou Artificial Intelligence Group laboratories.",
     },
     {
         path: "/admin",

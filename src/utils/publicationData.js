@@ -86,6 +86,7 @@ const PUBLICATION_AREA_BY_LAB = {
     "HEI Lab": "embodied-ai-robotics",
     "iKnow Lab": "knowledge-multimodal-llms",
     SAIL: "speech-generative-ai",
+    "BOM Lab": "embodied-ai-robotics",
 };
 
 const normalizeAreaKey = (value) =>

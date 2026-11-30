@@ -63,6 +63,16 @@ const CONTACT_DETAILS = {
         studentProfile:
             "We welcome curious, motivated students with basic knowledge of machine learning, programming, and mathematics.",
     },
+    bom: {
+        contactName: "Seong Hyeon Park",
+        contactRole: "Assistant Professor",
+        contactEmail: "seonghyp@ajou.ac.kr",
+        // Taken from the lab's Join page (bom.ajou.ac.kr/join/).
+        guidance:
+            "Email the professor with your CV and a short note on what you would like to work on. Graduate applicants should also include a transcript.",
+        studentProfile:
+            "The lab is recruiting M.S., Ph.D., and integrated students, and Ajou undergraduates for semester-long research projects, in robot learning and high-dimensional computer vision.",
+    },
 };
 
 export const CONTACT_LABS = LABORATORIES.map((lab) => ({
@@ -101,6 +111,13 @@ export const STUDENT_REPRESENTATIVES = [
     },
     {
         lab: "LAMDA Lab",
+        name: "Student representative",
+        koreanName: "추후 안내",
+        role: "To be announced",
+        email: null,
+    },
+    {
+        lab: "BOM Lab",
         name: "Student representative",
         koreanName: "추후 안내",
         role: "To be announced",

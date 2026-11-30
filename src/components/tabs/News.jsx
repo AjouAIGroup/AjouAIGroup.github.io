@@ -42,7 +42,7 @@ function News() {
             <div data-reveal className="tab-header page-head page-head--news">
                 <h1>News</h1>
                 <p className="page-head__summary">
-                    Publication announcements and updates from the five AAIG
+                    Publication announcements and updates from the AAIG
                     laboratories.
                 </p>
             </div>

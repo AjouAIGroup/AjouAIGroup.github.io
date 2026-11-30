@@ -30,7 +30,7 @@ export const HOME_RESEARCH_AREAS = [
         "vision-perception",
         "Vision & Perception",
         "Reliable visual understanding, representation learning, and perception across real-world environments.",
-        ["cvl", "iknow", "lamda"],
+        ["cvl", "iknow", "lamda", "bom"],
         VisionPerceptionImage,
     ),
     makeArea(
@@ -44,7 +44,7 @@ export const HOME_RESEARCH_AREAS = [
         "learning-foundation-models",
         "Learning Systems & Foundation Models",
         "Efficient, scalable, and generalizable learning systems for language, vision, and physical intelligence.",
-        ["cvl", "hei", "iknow", "lamda"],
+        ["cvl", "hei", "iknow", "lamda", "bom"],
         LearningFoundationModelsImage,
     ),
     makeArea(
@@ -65,7 +65,7 @@ export const HOME_RESEARCH_AREAS = [
         "embodied-intelligence",
         "Embodied Intelligence & Robot Learning",
         "Vision-language-action learning and adaptable robot skills for interaction in the physical world.",
-        ["cvl", "hei"],
+        ["cvl", "hei", "bom"],
         EmbodiedIntelligenceImage,
     ),
     makeArea(

@@ -115,7 +115,8 @@
     line-height: 0.8;
 }
 
-.aaig-research__identity--lamda .aaig-research__lab-wordmark {
+.aaig-research__identity--lamda .aaig-research__lab-wordmark,
+.aaig-research__identity--bom .aaig-research__lab-wordmark {
     font-size: clamp(1.75rem, 3.2vw, 2.7rem);
     letter-spacing: -0.075em;
 }

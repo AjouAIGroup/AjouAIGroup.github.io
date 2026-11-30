@@ -147,7 +147,7 @@ function AlbumForm({ editing, onChange, onPhotos, onSubmit, onCancel }) {
                         ))}
                     </div>
                     <p className="admin-field__hint">
-                        다섯 연구실이 모두 참여했다면 비워두세요.
+                        모든 연구실이 참여했다면 비워두세요.
                     </p>
                 </fieldset>
                 {input("description", `설명 (${MAX_TEXT_LENGTH}자까지)`, {

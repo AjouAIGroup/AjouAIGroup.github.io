@@ -4,6 +4,7 @@ import HeiPortrait from "../../assets/images/laboratories/hei-gicheon-kang.jpg";
 import IknowPortrait from "../../assets/images/laboratories/iknow-hyunsouk-cho.jpg";
 import LamdaPortrait from "../../assets/images/laboratories/lamda-kyung-ah-sohn.webp";
 import SailPortrait from "../../assets/images/laboratories/sail-sanghoon-lee.jpg";
+import BomPortrait from "../../assets/images/laboratories/bom-seong-hyeon-park.webp";
 import { LABORATORIES } from "../../data/laboratories";
 import { STUDENT_REPRESENTATIVES } from "../../data/contactDirectory";
 import useShuffledOrder from "../../hooks/useShuffledOrder";
@@ -69,6 +70,18 @@ const FACULTY = [
         href: "https://sites.google.com/site/kasohn/group",
         portrait: LamdaPortrait,
     },
+    {
+        name: "Seong Hyeon Park",
+        koreanName: "박성현",
+        lab: "BOM Lab",
+        role: "Assistant Professor",
+        department: "Department of Software, Ajou University",
+        email: "seonghyp@ajou.ac.kr",
+        interests:
+            "Robot Learning · Dexterous Manipulation · 3D/4D Reconstruction · Video Motion Estimation",
+        href: "https://bom.ajou.ac.kr/",
+        portrait: BomPortrait,
+    },
 ];
 
 function ExternalLink({ href, children, className }) {
@@ -102,9 +115,8 @@ function Lab() {
             <header data-reveal className="tab-header page-head page-head--lab">
                 <h1>Laboratories</h1>
                 <p className="page-head__summary">
-                    AAIG brings together five research labs working across
-                    vision, speech, embodied intelligence, and knowledge-based
-                    AI.
+                    AAIG brings together research labs working across vision,
+                    speech, embodied intelligence, and knowledge-based AI.
                 </p>
             </header>
 

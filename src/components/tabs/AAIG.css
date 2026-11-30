@@ -98,9 +98,8 @@
     box-sizing: border-box;
     width: min(54%, 62rem);
     display: grid;
-    /* A six-column frame centers five equal cards as a balanced 3 + 2
-       composition. It avoids treating the fifth laboratory as a wider,
-       visually different card. */
+    /* Six laboratories sit as two even rows of three; each card spans two
+       of the six columns. */
     grid-template-columns: repeat(6, minmax(0, 1fr));
     /* The container is sized by its content, so fr tracks equalise the two
        rows at their tallest card rather than splitting a fixed block in half
@@ -141,15 +140,6 @@
         both;
 }
 
-/* Center the second pair without creating an empty card or a different size. */
-.aaig-hero__laboratory:nth-child(4) {
-    grid-column: 2 / span 2;
-}
-
-.aaig-hero__laboratory:nth-child(5) {
-    grid-column: 4 / span 2;
-}
-
 .aaig-hero__laboratory:hover {
     background: rgba(248, 247, 244, 0.62);
     transform: translateY(-0.18rem);
@@ -183,7 +173,8 @@
     line-height: 0.9;
 }
 
-.aaig-hero__laboratory--lamda .aaig-hero__laboratory-identity span {
+.aaig-hero__laboratory--lamda .aaig-hero__laboratory-identity span,
+.aaig-hero__laboratory--bom .aaig-hero__laboratory-identity span {
     font-family: var(--font-sans);
     font-size: clamp(2.3rem, 3.2cqw, 3rem);
     font-weight: 700;
@@ -400,7 +391,7 @@
         height: auto;
         /* The cap belongs to the absolutely positioned desktop composition,
            where the grid is pinned inside a viewport-tall hero. Carried into
-           the static stack it shortens the container below the five cards it
+           the static stack it shortens the container below the cards it
            holds, and the hero clips whatever hangs past it: on any viewport
            under about 750px tall the last laboratory is cut in half or lost. */
         max-height: none;
@@ -409,12 +400,10 @@
         align-self: flex-end;
     }
 
-    /* The 3 + 2 desktop composition is explicit column placement. Left in
-       place it lands the stacked cards in implicit columns instead of the
-       single column below, splitting them in half and clipping their copy. */
-    .aaig-hero__laboratory,
-    .aaig-hero__laboratory:nth-child(4),
-    .aaig-hero__laboratory:nth-child(5) {
+    /* The desktop cards span two of six columns. Left in place that span
+       lands the stacked cards in implicit columns instead of the single
+       column below, splitting them in half and clipping their copy. */
+    .aaig-hero__laboratory {
         grid-column: auto;
     }
 
@@ -460,9 +449,10 @@
         font-size: 2.5rem;
     }
 
-    /* "LAMDA Lab" is the one wordmark that wraps in the narrow logo column,
-       which pushed it past the shared band. */
-    .aaig-hero__laboratory--lamda .aaig-hero__laboratory-identity span {
+    /* "LAMDA Lab" and "BOM Lab" wrap in the narrow logo column, which
+       pushed them past the shared band. */
+    .aaig-hero__laboratory--lamda .aaig-hero__laboratory-identity span,
+    .aaig-hero__laboratory--bom .aaig-hero__laboratory-identity span {
         font-size: 1.5rem;
     }
 

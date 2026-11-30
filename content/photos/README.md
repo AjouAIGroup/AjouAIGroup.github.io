@@ -20,12 +20,12 @@ activities such as workshops, seminars, retreats, and shared events.
     "title": "AAIG Joint Workshop",
     "date": "2026-10-15",
     "location": "Paldal Hall, Ajou University",
-    "labs": ["cvl", "sail", "hei", "iknow", "lamda"],
+    "labs": ["cvl", "sail", "hei", "iknow", "lamda", "bom"],
     "description": "One or two sentences about the activity.",
     "photos": [
         {
             "file": "01.webp",
-            "alt": "Students from five labs presenting posters in a hall",
+            "alt": "Students from every lab presenting posters in a hall",
             "caption": "Poster session"
         }
     ]
@@ -33,7 +33,7 @@ activities such as workshops, seminars, retreats, and shared events.
 ```
 
 - `title`, `date` (YYYY-MM-DD), and `photos` are required.
-- `labs` uses the lab keys `cvl` (MMAI), `sail`, `hei`, `iknow`, and `lamda`.
+- `labs` uses the lab keys `cvl` (MMAI), `sail`, `hei`, `iknow`, `lamda`, and `bom`.
   Leave it out when the whole group took part.
 - Every photo needs `alt`: a short description of what the photo shows, read
   aloud by screen readers. `caption` is optional and shown under the photo.

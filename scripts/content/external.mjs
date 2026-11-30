@@ -45,6 +45,8 @@ const VENUE_ALIASES = [
     ["European Conference on Computer Vision", "ECCV"],
     ["Robotics: Science and Systems", "RSS"],
     ["Conference on Robot Learning", "CoRL"],
+    ["Conference on Language Modeling", "COLM"],
+    ["Intelligent Vehicles Symposium", "IEEE IV"],
     ["Interspeech", "Interspeech"],
     ["Conference on Artificial Intelligence", "AAAI"],
     ["International Conference on Data Mining", "ICDM"],
@@ -196,7 +198,7 @@ const AREA_BY_VENUE = [
         "computer_vision_and_learning_algorithms",
     ],
     [
-        /^(?:ACL|EMNLP|NAACL|COLING|LREC|Findings of EMNLP|Interspeech|ICASSP|IEEE TASLP|SIGIR|CIKM|KDD|DASFAA|PAKDD|ICDM|ICDE|TKDE|VLDB|ASONAM|BigComp|FEIII)\b/i,
+        /^(?:ACL|EMNLP|NAACL|COLING|COLM|LREC|Findings of EMNLP|Interspeech|ICASSP|IEEE TASLP|SIGIR|CIKM|KDD|DASFAA|PAKDD|ICDM|ICDE|TKDE|VLDB|ASONAM|BigComp|FEIII)\b/i,
         "efficient_learning_for_llms",
     ],
     [/^(?:CoRL|RSS|ICRA|IROS)\b/i, "robot_learning"],
@@ -513,6 +515,74 @@ const parseSailPublications = (html, source) => {
     return items;
 };
 
+// BOM Lab's site (Next.js, prerendered) groups papers under a year heading,
+// one <article> per paper: the title in <h3>, the authors in the first <p>,
+// and the venue in an italic <span>, written as "Full Name (ABBR)". The
+// parentheses are dropped rather than stripped with their content, so both
+// the full name and the abbreviation are there for the venue aliases.
+// Preprints have no venue and are skipped, as for the other labs.
+const parseBomPublications = (html, source) => {
+    const years = [...String(html).matchAll(/<h2\b[^>]*>\s*(20\d{2})\s*<\/h2>/gi)];
+    const articles = [...String(html).matchAll(/<article\b[^>]*>([\s\S]*?)<\/article>/gi)];
+    return articles
+        .map((match) => {
+            const offset = match.index ?? 0;
+            const year = [...years].reverse().find((heading) => (heading.index ?? 0) < offset)?.[1];
+            const body = match[1];
+            const title = htmlToText(body.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/i)?.[1] ?? "");
+            const authors = htmlToText(body.match(/<p\b[^>]*>([\s\S]*?)<\/p>/i)?.[1] ?? "")
+                .replace(/\s*\*/g, "")
+                .replace(/\s+,/g, ",");
+            const venue = htmlToText(
+                body.match(/<span\b[^>]*class=["'][^"']*\bitalic\b[^"']*["'][^>]*>([\s\S]*?)<\/span>/i)?.[1] ?? "",
+            ).replace(/[()]/g, " ");
+            return publicationItem({
+                source,
+                title,
+                authors,
+                venueText: venue,
+                year,
+                url: firstAnchorUrl(body, source.url),
+            });
+        })
+        .filter(Boolean);
+};
+
+// The news page lists one <article> per item with a machine-readable
+// <time dateTime>, a category label (Publication, People, News), the title
+// in <h3>, and a one-paragraph summary.
+const parseBomNews = (html, source) =>
+    [...String(html).matchAll(/<article\b[^>]*>([\s\S]*?)<\/article>/gi)]
+        .map((match) => {
+            const body = match[1];
+            const date = body.match(/<time\b[^>]*dateTime=["'](20\d{2}-\d{2}-\d{2})["']/i)?.[1] ?? "";
+            const label = htmlToText(body.match(/<\/time>\s*<span\b[^>]*>([\s\S]*?)<\/span>/i)?.[1] ?? "");
+            const title = htmlToText(body.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/i)?.[1] ?? "");
+            const summary = htmlToText(body.match(/<p\b[^>]*>([\s\S]*?)<\/p>/i)?.[1] ?? "");
+            if (!date || !title || !summary) {
+                return null;
+            }
+            const type = /publication/i.test(label)
+                ? "paper_accepted"
+                : /recruit/i.test(title)
+                  ? "notice"
+                  : "general";
+            return {
+                id: `${source.id}-${normalizeSlug(title)}-${date}`,
+                type,
+                title,
+                summary,
+                date,
+                related_person: source.lab,
+                venue: "",
+                external_url: source.url,
+                generated_from: source.id,
+                source_id: source.id,
+                source_url: source.url,
+            };
+        })
+        .filter(Boolean);
+
 const ADAPTERS = {
     "cvl-publications": parseCvlPublications,
     "hei-publications": parseHeiPublications,
@@ -521,6 +591,8 @@ const ADAPTERS = {
     "lamda-publications": parseLamdaPublications,
     "sail-publications": parseSailPublications,
     "lamda-news": parseLamdaNews,
+    "bom-publications": parseBomPublications,
+    "bom-news": parseBomNews,
 };
 
 const fetchSource = async (source) => {

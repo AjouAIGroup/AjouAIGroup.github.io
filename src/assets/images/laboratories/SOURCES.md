@@ -14,5 +14,8 @@ The assets in this directory were collected on 2026-08-24 from the official webs
     - `iknow-hyunsouk-cho.jpg` was updated from [Ajou University's official Department of Software faculty profile](https://software.ajou.ac.kr/bbs/board.php?tbl=professor).
 - LAMDA Lab: [official lab page](https://sites.google.com/site/kasohn/group)
     - `lamda-kyung-ah-sohn.webp` was collected from [Ajou University's official Department of Software faculty profile](https://sw.ajou.ac.kr/sw/faculty/professor02.do).
+- BOM Lab (Body, Object, and Motion Lab): [official homepage](https://bom.ajou.ac.kr/), collected on 2026-11-30
+    - `bom-seong-hyeon-park.webp` was collected from [Ajou University's official Department of Software faculty profile](https://software.ajou.ac.kr/board/professor) and converted to WebP without metadata.
+    - `../research_labs/bom-research.webp` is the Body research image published on the lab's [Research page](https://bom.ajou.ac.kr/research/).
 
 Replace or remove these images if a source laboratory updates its site, branding, or image-use guidance.

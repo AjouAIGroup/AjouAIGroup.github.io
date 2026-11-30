@@ -168,6 +168,10 @@
 .app:not(.app--home)
     .main-content__body
     .lab-page__item--lamda
+    p.lab-page__wordmark,
+.app:not(.app--home)
+    .main-content__body
+    .lab-page__item--bom
     p.lab-page__wordmark {
     padding: 0.12em 0 0.18em;
     font-family: var(--font-sans) !important;

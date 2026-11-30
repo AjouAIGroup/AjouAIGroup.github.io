@@ -17,7 +17,7 @@ export const NEWS_TYPE_LABELS = {
 
 export const NEWS_TYPES = Object.keys(NEWS_TYPE_LABELS);
 
-export const LAB_KEYS = ["cvl", "sail", "hei", "iknow", "lamda"];
+export const LAB_KEYS = ["cvl", "sail", "hei", "iknow", "lamda", "bom"];
 
 export const NEWS_CONTENT_PATH = "content/news";
 export const NEWS_IMAGE_PATH = "content/news/images";

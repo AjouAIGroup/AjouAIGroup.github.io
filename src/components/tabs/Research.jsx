@@ -15,8 +15,8 @@ function Research() {
                 className="tab-header page-head page-head--research">
                 <h1>Research</h1>
                 <p className="page-head__summary">
-                    AAIG connects five labs working across vision, speech,
-                    embodied intelligence, and knowledge-based AI.
+                    AAIG connects labs working across vision, speech, embodied
+                    intelligence, and knowledge-based AI.
                 </p>
             </header>
 

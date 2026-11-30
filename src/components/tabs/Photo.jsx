@@ -95,7 +95,7 @@ function Photo() {
             <div data-reveal className="tab-header page-head page-head--photo">
                 <h1>Photos</h1>
                 <p className="page-head__summary">
-                    Moments from workshops, seminars, and events the five AAIG
+                    Moments from workshops, seminars, and events the AAIG
                     laboratories share.
                 </p>
             </div>

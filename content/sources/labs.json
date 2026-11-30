@@ -74,6 +74,23 @@
       "adapter": "lamda-news",
       "url": "https://sites.google.com/site/kasohn/group",
       "enabled": true
+    },
+    {
+      "id": "bom-publications",
+      "lab": "BOM Lab",
+      "kind": "publication",
+      "adapter": "bom-publications",
+      "url": "https://bom.ajou.ac.kr/publications/",
+      "category": "robot_learning",
+      "enabled": true
+    },
+    {
+      "id": "bom-news",
+      "lab": "BOM Lab",
+      "kind": "news",
+      "adapter": "bom-news",
+      "url": "https://bom.ajou.ac.kr/news/",
+      "enabled": true
     }
   ]
 }

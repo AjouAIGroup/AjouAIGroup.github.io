@@ -1,36 +1,6 @@
 {
   "albums": [
     {
-      "id": "2026-12-06-mmai-lab-at-neurips-2026",
-      "title": "MMAI Lab at NeurIPS 2026",
-      "date": "2026-12-06",
-      "location": "Georgia World Congress Center, Atlanta, Georgia, USA",
-      "labs": [
-        "cvl"
-      ],
-      "description": "MMAI Lab students presented two posters at the NeurIPS 2026 Atlanta satellite: \"Differentiable Bit-Widths: Co-optimizing Pruning and Quantization via SVD for Ultra-Efficient LLM Compression\" and \"Efficient Test-time Adaptation through Candidate Verification and Divergence Shifts.\"",
-      "photos": [
-        {
-          "file": "01-neurips-dbw.webp",
-          "alt": "Hankyul Kang next to the Differentiable Bit-Widths poster at NeurIPS 2026",
-          "caption": "Hankyul Kang (student) at the Differentiable Bit-Widths poster.",
-          "thumb": true
-        },
-        {
-          "file": "02-neurips-ttc.webp",
-          "alt": "Seunghun Kang and Seungmin Oh on either side of the Efficient Test-time Adaptation poster at NeurIPS 2026",
-          "caption": "From left: Seunghun Kang (student) and Seungmin Oh (student) at the Efficient Test-time Adaptation poster.",
-          "thumb": true
-        },
-        {
-          "file": "03-neurips-group.webp",
-          "alt": "Five MMAI Lab members sitting in front of the Welcome to Atlanta NeurIPS 2026 sign",
-          "caption": "Donghyun Kim, Eunju Shin, Hankyul Kang, Seunghun Kang, and Seungmin Oh at the NeurIPS 2026 venue in Atlanta.",
-          "thumb": true
-        }
-      ]
-    },
-    {
       "id": "2026-11-09-mmai-lab-at-corl-2026",
       "title": "MMAI Lab at CoRL 2026",
       "date": "2026-11-09",

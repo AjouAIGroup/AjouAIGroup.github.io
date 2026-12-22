@@ -94,6 +94,8 @@ export const PUBLICATION_VENUES = [
     "IEEE Access",
     "CoRL",
     "COLING",
+    "COLM",
+    "IEEE IV",
 ];
 
 const APPROVED_VENUES = new Set(PUBLICATION_VENUES);

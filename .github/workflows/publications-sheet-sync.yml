@@ -35,18 +35,30 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      - name: Pull publication sheet
-        run: npm run publications:pull
+      - name: Sync publication sheet onto the latest main
+        run: |
+          sync() {
+            npm run publications:pull
+            npm run content:sync
+            npm run validate:content
+          }
+          sync
+
+          # Saving several rows on /admin starts several runs back to back.
+          # If an earlier run's PR is merged while this one works, this
+          # checkout is behind main and its PR would conflict, so the sync is
+          # redone on top of the latest main.
+          git fetch --quiet origin "$GITHUB_REF_NAME"
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
+            echo "::notice::$GITHUB_REF_NAME moved during this run; syncing again on top of it."
+            git reset --hard --quiet FETCH_HEAD
+            npm ci
+            sync
+          fi
         env:
           PUBLICATIONS_SHEET_CSV_URL: ${{ vars.PUBLICATIONS_SHEET_CSV_URL }}
           PUBLICATIONS_SHEET_URL: ${{ vars.PUBLICATIONS_SHEET_URL }}
           ALLOW_LARGE_PUBLICATION_DELETION: ${{ inputs.allow_large_deletion || 'false' }}
-
-      - name: Sync generated content
-        run: npm run content:sync
-
-      - name: Validate content
-        run: npm run validate:content
 
       - name: Build site
         run: npm run build:static
@@ -56,7 +68,34 @@ jobs:
           VITE_CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.VITE_CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
           VITE_PUBLICATIONS_SHEET_URL: ${{ vars.PUBLICATIONS_SHEET_URL }}
 
+      - name: Check for publication changes
+        id: changes
+        run: |
+          if git diff --quiet -- \
+            content/publications/sheet.snapshot.json \
+            src/generated/publications.generated.json \
+            src/generated/news.generated.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # With nothing to change, main already matches the sheet, so an open
+      # sync PR can only hold an older copy of it, usually one that conflicts.
+      - name: Close stale sync pull request
+        if: steps.changes.outputs.changed == 'false'
+        run: |
+          number=$(gh pr list --head automation/publications-sheet-sync \
+            --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh pr close "$number" --delete-branch --comment \
+              "main에 이미 Google Sheet와 같은 내용이 반영되어 있어 닫습니다."
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+
       - name: Create review pull request
+        if: steps.changes.outputs.changed == 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           commit-message: "content: sync publications from Google Sheets"

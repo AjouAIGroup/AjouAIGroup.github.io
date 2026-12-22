@@ -3,7 +3,7 @@
     "schema_version": "1.0",
     "source": "google-sheets",
     "source_url": "https://docs.google.com/spreadsheets/d/1PRm4WZoLHfLwasA2GI3XbuZhO-Qnm8HNAfeRhdZzwCE/edit?usp=sharing",
-    "synced_at": "2026-12-22T08:46:47.412Z"
+    "synced_at": "2026-12-22T08:48:31.083Z"
   },
   "items": [
     {
@@ -2446,6 +2446,36 @@
       "added_at": "2026-09-29T07:47:55.163Z"
     },
     {
+      "id": "sheet-tabular-transfer-learning-via-prompting-llms",
+      "key": "sheet-tabular-transfer-learning-via-prompting-llms",
+      "category": "efficient_learning_for_llms",
+      "status": "published",
+      "title": "Tabular Transfer Learning via Prompting LLMs",
+      "summary": "COLM 2024 publication from BOM Lab.",
+      "featured": false,
+      "research_meta": {
+        "author": "Jaehyun Nam, Woomin Song, Seong Hyeon Park, Jihoon Tack, Sukmin Yun, Jaehyung Kim, Kyu Hwan Oh, Jinwoo Shin",
+        "published_place": "COLM 2024",
+        "published_date": "2024-01-01",
+        "keywords": [],
+        "labs": [
+          "BOM Lab"
+        ],
+        "pdf_link": "",
+        "arxiv_link": "",
+        "github_link": "",
+        "project_link": "https://arxiv.org/abs/2408.11063",
+        "source_code_link": "",
+        "paper_link": "https://arxiv.org/abs/2408.11063"
+      },
+      "content": {
+        "problem": "",
+        "solve": "",
+        "expermental_result": ""
+      },
+      "added_at": "2026-12-22T08:48:31.079Z"
+    },
+    {
       "id": "sheet-trackime-enhanced-video-point-tracking-via-instance-motion-estimation",
       "key": "sheet-trackime-enhanced-video-point-tracking-via-instance-motion-estimation",
       "category": "robot_learning",
@@ -3794,6 +3824,36 @@
         "expermental_result": ""
       },
       "added_at": "2026-10-19T07:14:24.223Z"
+    },
+    {
+      "id": "sheet-sequence-to-sequence-prediction-of-vehicle-trajectory-via-lstm-encoder-decoder-architecture",
+      "key": "sheet-sequence-to-sequence-prediction-of-vehicle-trajectory-via-lstm-encoder-decoder-architecture",
+      "category": "robot_learning",
+      "status": "published",
+      "title": "Sequence-to-Sequence Prediction of Vehicle Trajectory via LSTM Encoder-Decoder Architecture",
+      "summary": "IEEE IV 2018 publication from BOM Lab.",
+      "featured": false,
+      "research_meta": {
+        "author": "Seong Hyeon Park, ByeongDo Kim, Chang Mook Kang, Chung Choo Chung, Jun Won Choi",
+        "published_place": "IEEE IV 2018",
+        "published_date": "2018-01-01",
+        "keywords": [],
+        "labs": [
+          "BOM Lab"
+        ],
+        "pdf_link": "",
+        "arxiv_link": "",
+        "github_link": "",
+        "project_link": "https://arxiv.org/abs/1802.06338",
+        "source_code_link": "",
+        "paper_link": "https://arxiv.org/abs/1802.06338"
+      },
+      "content": {
+        "problem": "",
+        "solve": "",
+        "expermental_result": ""
+      },
+      "added_at": "2026-12-22T08:48:31.079Z"
     },
     {
       "id": "iknow-publications-gradable-adjective-embedding-for-commonsense-knowledge",

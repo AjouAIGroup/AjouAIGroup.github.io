@@ -2236,6 +2236,27 @@
       ]
     },
     {
+      "id": "publication-sheet-ifseg-image-free-semantic-segmentation-via-vision-language-model",
+      "type": "paper_accepted",
+      "title": "IFSeg: Image-free Semantic Segmentation via Vision-Language Model",
+      "summary": "CVPR 2023 publication from BOM Lab.",
+      "date": "2023-01-01",
+      "year": 2023,
+      "related_person": "Sukmin Yun, Seong Hyeon Park, Paul Hongsuck Seo, Jinwoo Shin",
+      "venue": "CVPR 2023",
+      "external_url": "",
+      "internal_slug": "publication-sheet-ifseg-image-free-semantic-segmentation-via-vision-language-model",
+      "is_external": false,
+      "featured": false,
+      "publication_id": "sheet-ifseg-image-free-semantic-segmentation-via-vision-language-model",
+      "publication_title": "IFSeg: Image-free Semantic Segmentation via Vision-Language Model",
+      "publication_query": "IFSeg: Image-free Semantic Segmentation via Vision-Language Model",
+      "generated_from": "publications-auto",
+      "publication_ids": [
+        "sheet-ifseg-image-free-semantic-segmentation-via-vision-language-model"
+      ]
+    },
+    {
       "id": "publication-iknow-publications-fpadametric-false-positive-aware-adaptive-metric-learning-for-session-based-recommendation",
       "type": "paper_accepted",
       "title": "FPAdaMetric: False-positive-aware Adaptive Metric Learning for Session-based Recommendation",
@@ -2380,6 +2401,27 @@
       "generated_from": "publications-auto",
       "publication_ids": [
         "sail-publications-stylevc-non-parallel-voice-conversion-with-adversarial-style-generalization"
+      ]
+    },
+    {
+      "id": "publication-sheet-k-centered-patch-sampling-for-efficient-video-recognition",
+      "type": "paper_accepted",
+      "title": "K-centered Patch Sampling for Efficient Video Recognition",
+      "summary": "ECCV 2022 publication from BOM Lab.",
+      "date": "2022-01-01",
+      "year": 2022,
+      "related_person": "Seong Hyeon Park, Jihoon Tack, Byeongho Heo, Jung-Woo Ha, Jinwoo Shin",
+      "venue": "ECCV 2022",
+      "external_url": "",
+      "internal_slug": "publication-sheet-k-centered-patch-sampling-for-efficient-video-recognition",
+      "is_external": false,
+      "featured": false,
+      "publication_id": "sheet-k-centered-patch-sampling-for-efficient-video-recognition",
+      "publication_title": "K-centered Patch Sampling for Efficient Video Recognition",
+      "publication_query": "K-centered Patch Sampling for Efficient Video Recognition",
+      "generated_from": "publications-auto",
+      "publication_ids": [
+        "sheet-k-centered-patch-sampling-for-efficient-video-recognition"
       ]
     },
     {
@@ -2572,6 +2614,27 @@
       ]
     },
     {
+      "id": "publication-sheet-lapred-lane-aware-prediction-of-multi-modal-future-trajectories-of-dynamic-agents",
+      "type": "paper_accepted",
+      "title": "LaPred: Lane-Aware Prediction of Multi-Modal Future Trajectories of Dynamic Agents",
+      "summary": "CVPR 2021 publication from BOM Lab.",
+      "date": "2021-01-01",
+      "year": 2021,
+      "related_person": "ByeoungDo Kim, Seong Hyeon Park, Seokhwan Lee, Elbek Khoshimjonov, Dongsuk Kum, Junsoo Kim, Jeong Soo Kim, Jun Won Choi",
+      "venue": "CVPR 2021",
+      "external_url": "",
+      "internal_slug": "publication-sheet-lapred-lane-aware-prediction-of-multi-modal-future-trajectories-of-dynamic-agents",
+      "is_external": false,
+      "featured": false,
+      "publication_id": "sheet-lapred-lane-aware-prediction-of-multi-modal-future-trajectories-of-dynamic-agents",
+      "publication_title": "LaPred: Lane-Aware Prediction of Multi-Modal Future Trajectories of Dynamic Agents",
+      "publication_query": "LaPred: Lane-Aware Prediction of Multi-Modal Future Trajectories of Dynamic Agents",
+      "generated_from": "publications-auto",
+      "publication_ids": [
+        "sheet-lapred-lane-aware-prediction-of-multi-modal-future-trajectories-of-dynamic-agents"
+      ]
+    },
+    {
       "id": "cvl-news-a-paper-has-been-accepted-at-ieee-transactions-on-pattern-analysis-and-machine-intelligence-2020-12-31",
       "type": "paper_accepted",
       "title": "A paper has been accepted at IEEE Transactions on Pattern Analysis and Machine Intelligence",
@@ -2714,6 +2777,27 @@
       "generated_from": "publications-auto",
       "publication_ids": [
         "sail-publications-audio-dequantization-for-high-fidelity-audio-generation-in-flow-based-neural-vocoder"
+      ]
+    },
+    {
+      "id": "publication-sheet-diverse-and-admissible-trajectory-forecasting-through-multimodal-context-understanding",
+      "type": "paper_accepted",
+      "title": "Diverse and Admissible Trajectory Forecasting through Multimodal Context Understanding",
+      "summary": "ECCV 2020 publication from BOM Lab.",
+      "date": "2020-01-01",
+      "year": 2020,
+      "related_person": "Seong Hyeon Park, Gyubok Lee, Manoj Bhat, Jimin Seo, Minseok Kang, Jonathan Francis, Ashwin R. Jadhav, Paul Pu Liang, Louis-Philippe Morency",
+      "venue": "ECCV 2020",
+      "external_url": "",
+      "internal_slug": "publication-sheet-diverse-and-admissible-trajectory-forecasting-through-multimodal-context-understanding",
+      "is_external": false,
+      "featured": false,
+      "publication_id": "sheet-diverse-and-admissible-trajectory-forecasting-through-multimodal-context-understanding",
+      "publication_title": "Diverse and Admissible Trajectory Forecasting through Multimodal Context Understanding",
+      "publication_query": "Diverse and Admissible Trajectory Forecasting through Multimodal Context Understanding",
+      "generated_from": "publications-auto",
+      "publication_ids": [
+        "sheet-diverse-and-admissible-trajectory-forecasting-through-multimodal-context-understanding"
       ]
     },
     {

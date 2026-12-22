@@ -124,6 +124,27 @@
       ]
     },
     {
+      "id": "publication-sheet-pose6daug-physically-plausible-multi-view-object-swapping-for-robot-data-augmentation",
+      "type": "paper_accepted",
+      "title": "Pose6DAug: Physically Plausible Multi-view Object Swapping for Robot Data Augmentation",
+      "summary": "NeurIPS 2026 publication from BOM Lab.",
+      "date": "2026-09-24",
+      "year": 2026,
+      "related_person": "Jonghoon Lee, Seong Hyeon Park, Byungwoo Jeon, Minha Lee, Jinwoo Shin",
+      "venue": "NeurIPS 2026",
+      "external_url": "",
+      "internal_slug": "publication-sheet-pose6daug-physically-plausible-multi-view-object-swapping-for-robot-data-augmentation",
+      "is_external": false,
+      "featured": false,
+      "publication_id": "sheet-pose6daug-physically-plausible-multi-view-object-swapping-for-robot-data-augmentation",
+      "publication_title": "Pose6DAug: Physically Plausible Multi-view Object Swapping for Robot Data Augmentation",
+      "publication_query": "Pose6DAug: Physically Plausible Multi-view Object Swapping for Robot Data Augmentation",
+      "generated_from": "publications-auto",
+      "publication_ids": [
+        "sheet-pose6daug-physically-plausible-multi-view-object-swapping-for-robot-data-augmentation"
+      ]
+    },
+    {
       "id": "publication-sheet-wavegen-truly-end-to-end-waveform-generation-via-internal-spectral-trajectory-learning",
       "type": "paper_accepted",
       "title": "WaveGen: Truly End-to-End Waveform Generation via Internal Spectral Trajectory Learning",
@@ -1446,6 +1467,27 @@
       ]
     },
     {
+      "id": "publication-sheet-track3r-joint-point-map-and-trajectory-prior-for-spatiotemporal-3d-understanding",
+      "type": "paper_accepted",
+      "title": "Track3R: Joint Point Map and Trajectory Prior for Spatiotemporal 3D Understanding",
+      "summary": "NeurIPS 2025 publication from BOM Lab.",
+      "date": "2025-01-01",
+      "year": 2025,
+      "related_person": "Seong Hyeon Park, Jinwoo Shin",
+      "venue": "NeurIPS 2025",
+      "external_url": "",
+      "internal_slug": "publication-sheet-track3r-joint-point-map-and-trajectory-prior-for-spatiotemporal-3d-understanding",
+      "is_external": false,
+      "featured": false,
+      "publication_id": "sheet-track3r-joint-point-map-and-trajectory-prior-for-spatiotemporal-3d-understanding",
+      "publication_title": "Track3R: Joint Point Map and Trajectory Prior for Spatiotemporal 3D Understanding",
+      "publication_query": "Track3R: Joint Point Map and Trajectory Prior for Spatiotemporal 3D Understanding",
+      "generated_from": "publications-auto",
+      "publication_ids": [
+        "sheet-track3r-joint-point-map-and-trajectory-prior-for-spatiotemporal-3d-understanding"
+      ]
+    },
+    {
       "id": "cvl-news-two-papers-have-been-accepted-at-wacv-2025-2024-12-31",
       "type": "paper_accepted",
       "title": "Two papers have been accepted at WACV 2025",
@@ -1927,6 +1969,27 @@
       ]
     },
     {
+      "id": "publication-sheet-mc2-multi-view-consistent-depth-estimation-via-coordinated-image-based-neural-rendering",
+      "type": "paper_accepted",
+      "title": "MC2: Multi-view Consistent Depth Estimation via Coordinated Image-based Neural Rendering",
+      "summary": "CVPR Workshop 2024 publication from BOM Lab.",
+      "date": "2024-01-01",
+      "year": 2024,
+      "related_person": "Subin Kim, Seong Hyeon Park, Sihyun Yu, Kihyuk Sohn, Jinwoo Shin",
+      "venue": "CVPR Workshop 2024",
+      "external_url": "",
+      "internal_slug": "publication-sheet-mc2-multi-view-consistent-depth-estimation-via-coordinated-image-based-neural-rendering",
+      "is_external": false,
+      "featured": false,
+      "publication_id": "sheet-mc2-multi-view-consistent-depth-estimation-via-coordinated-image-based-neural-rendering",
+      "publication_title": "MC2: Multi-view Consistent Depth Estimation via Coordinated Image-based Neural Rendering",
+      "publication_query": "MC2: Multi-view Consistent Depth Estimation via Coordinated Image-based Neural Rendering",
+      "generated_from": "publications-auto",
+      "publication_ids": [
+        "sheet-mc2-multi-view-consistent-depth-estimation-via-coordinated-image-based-neural-rendering"
+      ]
+    },
+    {
       "id": "publication-sheet-psydial-personality-based-synthetic-dialogue-generation-using-large-language-models",
       "type": "paper_accepted",
       "title": "PSYDIAL: Personality-based Synthetic Dialogue Generation using Large Language Models",
@@ -1945,6 +2008,27 @@
       "generated_from": "publications-auto",
       "publication_ids": [
         "sheet-psydial-personality-based-synthetic-dialogue-generation-using-large-language-models"
+      ]
+    },
+    {
+      "id": "publication-sheet-trackime-enhanced-video-point-tracking-via-instance-motion-estimation",
+      "type": "paper_accepted",
+      "title": "TrackIME: Enhanced Video Point Tracking via Instance Motion Estimation",
+      "summary": "NeurIPS 2024 publication from BOM Lab.",
+      "date": "2024-01-01",
+      "year": 2024,
+      "related_person": "Seong Hyeon Park, Huiwon Jang, Byungwoo Jeon, Sukmin Yun, Paul Hongsuck Seo, Jinwoo Shin",
+      "venue": "NeurIPS 2024",
+      "external_url": "",
+      "internal_slug": "publication-sheet-trackime-enhanced-video-point-tracking-via-instance-motion-estimation",
+      "is_external": false,
+      "featured": false,
+      "publication_id": "sheet-trackime-enhanced-video-point-tracking-via-instance-motion-estimation",
+      "publication_title": "TrackIME: Enhanced Video Point Tracking via Instance Motion Estimation",
+      "publication_query": "TrackIME: Enhanced Video Point Tracking via Instance Motion Estimation",
+      "generated_from": "publications-auto",
+      "publication_ids": [
+        "sheet-trackime-enhanced-video-point-tracking-via-instance-motion-estimation"
       ]
     },
     {

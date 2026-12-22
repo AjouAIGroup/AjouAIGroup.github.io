@@ -3,9 +3,69 @@
     "schema_version": "1.0",
     "source": "google-sheets",
     "source_url": "https://docs.google.com/spreadsheets/d/1PRm4WZoLHfLwasA2GI3XbuZhO-Qnm8HNAfeRhdZzwCE/edit?usp=sharing",
-    "synced_at": "2026-12-22T08:42:32.088Z"
+    "synced_at": "2026-12-22T08:46:47.412Z"
   },
   "items": [
+    {
+      "id": "sheet-conact-contact-as-action-for-multi-fingered-robot-hand-policies-from-human-videos",
+      "key": "sheet-conact-contact-as-action-for-multi-fingered-robot-hand-policies-from-human-videos",
+      "category": "robot_learning",
+      "status": "published",
+      "title": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
+      "summary": "ICLR 2027 publication from BOM Lab.",
+      "featured": false,
+      "research_meta": {
+        "author": "Beomjun Kim, Seunghoon Sim, Seungjun Moon, Seong Hyeon Park §, Jinwoo Shin §",
+        "published_place": "ICLR 2027",
+        "published_date": "2027-01-01",
+        "keywords": [],
+        "labs": [
+          "BOM Lab"
+        ],
+        "pdf_link": "",
+        "arxiv_link": "",
+        "github_link": "",
+        "project_link": "https://arxiv.org/abs/2612.09925",
+        "source_code_link": "",
+        "paper_link": "https://arxiv.org/abs/2612.09925"
+      },
+      "content": {
+        "problem": "",
+        "solve": "",
+        "expermental_result": ""
+      },
+      "added_at": "2026-12-22T08:46:47.405Z"
+    },
+    {
+      "id": "sheet-forge3d-faithful-observation-grounded-3d-mesh-generation-via-latent-forcing",
+      "key": "sheet-forge3d-faithful-observation-grounded-3d-mesh-generation-via-latent-forcing",
+      "category": "robot_learning",
+      "status": "published",
+      "title": "FORGE3D: Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
+      "summary": "ICLR 2027 publication from BOM Lab.",
+      "featured": false,
+      "research_meta": {
+        "author": "Jonghoon Lee, Byungwoo Jeon, Doosan Baek, Jinil Kim, Seong Hyeon Park §, Jinwoo Shin §",
+        "published_place": "ICLR 2027",
+        "published_date": "2027-01-01",
+        "keywords": [],
+        "labs": [
+          "BOM Lab"
+        ],
+        "pdf_link": "",
+        "arxiv_link": "",
+        "github_link": "",
+        "project_link": "https://arxiv.org/abs/2612.18731",
+        "source_code_link": "",
+        "paper_link": "https://arxiv.org/abs/2612.18731"
+      },
+      "content": {
+        "problem": "",
+        "solve": "",
+        "expermental_result": ""
+      },
+      "added_at": "2026-12-22T08:46:47.405Z"
+    },
     {
       "id": "cvl-publications-colla-q-toward-collaborative-experts-in-moe-quantization-via-minimax-precision-balancing",
       "key": "cvl-publications-colla-q-toward-collaborative-experts-in-moe-quantization-via-minimax-precision-balancing",

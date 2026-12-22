@@ -3,7 +3,7 @@
     "schema_version": "1.1",
     "source": "google-sheets snapshot",
     "source_url": "https://docs.google.com/spreadsheets/d/1PRm4WZoLHfLwasA2GI3XbuZhO-Qnm8HNAfeRhdZzwCE/edit?usp=sharing",
-    "source_synced_at": "2026-11-18T12:04:49.052Z",
+    "source_synced_at": "2026-12-22T08:28:05.632Z",
     "categories": [
       "efficient_learning_for_llms",
       "computer_vision_and_learning_algorithms",
@@ -2576,6 +2576,36 @@
       }
     },
     {
+      "id": "sheet-ifseg-image-free-semantic-segmentation-via-vision-language-model",
+      "key": "sheet-ifseg-image-free-semantic-segmentation-via-vision-language-model",
+      "category": "computer_vision_and_learning_algorithms",
+      "status": "published",
+      "title": "IFSeg: Image-free Semantic Segmentation via Vision-Language Model",
+      "summary": "CVPR 2023 publication from BOM Lab.",
+      "featured": false,
+      "research_meta": {
+        "author": "Sukmin Yun, Seong Hyeon Park, Paul Hongsuck Seo, Jinwoo Shin",
+        "published_place": "CVPR 2023",
+        "published_date": "2023-01-01",
+        "keywords": [],
+        "labs": [
+          "BOM Lab"
+        ],
+        "pdf_link": "",
+        "arxiv_link": "",
+        "github_link": "",
+        "project_link": "https://arxiv.org/abs/2303.14396",
+        "source_code_link": "",
+        "paper_link": "https://arxiv.org/abs/2303.14396"
+      },
+      "content": {
+        "problem": "",
+        "solve": "",
+        "expermental_result": ""
+      },
+      "added_at": "2026-12-22T08:28:05.625Z"
+    },
+    {
       "id": "iknow-publications-fpadametric-false-positive-aware-adaptive-metric-learning-for-session-based-recommendation",
       "key": "iknow-publications-fpadametric-false-positive-aware-adaptive-metric-learning-for-session-based-recommendation",
       "category": "efficient_learning_for_llms",
@@ -2777,6 +2807,36 @@
         "solve": "",
         "expermental_result": ""
       }
+    },
+    {
+      "id": "sheet-k-centered-patch-sampling-for-efficient-video-recognition",
+      "key": "sheet-k-centered-patch-sampling-for-efficient-video-recognition",
+      "category": "computer_vision_and_learning_algorithms",
+      "status": "published",
+      "title": "K-centered Patch Sampling for Efficient Video Recognition",
+      "summary": "ECCV 2022 publication from BOM Lab.",
+      "featured": false,
+      "research_meta": {
+        "author": "Seong Hyeon Park, Jihoon Tack, Byeongho Heo, Jung-Woo Ha, Jinwoo Shin",
+        "published_place": "ECCV 2022",
+        "published_date": "2022-01-01",
+        "keywords": [],
+        "labs": [
+          "BOM Lab"
+        ],
+        "pdf_link": "",
+        "arxiv_link": "",
+        "github_link": "",
+        "project_link": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/4672_ECCV_2022_paper.php",
+        "source_code_link": "",
+        "paper_link": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/4672_ECCV_2022_paper.php"
+      },
+      "content": {
+        "problem": "",
+        "solve": "",
+        "expermental_result": ""
+      },
+      "added_at": "2026-12-22T08:28:05.625Z"
     },
     {
       "id": "cvl-publications-dual-aggregated-feature-pyramid-network-for-multi-label-classification",
@@ -3098,6 +3158,36 @@
       }
     },
     {
+      "id": "sheet-lapred-lane-aware-prediction-of-multi-modal-future-trajectories-of-dynamic-agents",
+      "key": "sheet-lapred-lane-aware-prediction-of-multi-modal-future-trajectories-of-dynamic-agents",
+      "category": "computer_vision_and_learning_algorithms",
+      "status": "published",
+      "title": "LaPred: Lane-Aware Prediction of Multi-Modal Future Trajectories of Dynamic Agents",
+      "summary": "CVPR 2021 publication from BOM Lab.",
+      "featured": false,
+      "research_meta": {
+        "author": "ByeoungDo Kim, Seong Hyeon Park, Seokhwan Lee, Elbek Khoshimjonov, Dongsuk Kum, Junsoo Kim, Jeong Soo Kim, Jun Won Choi",
+        "published_place": "CVPR 2021",
+        "published_date": "2021-01-01",
+        "keywords": [],
+        "labs": [
+          "BOM Lab"
+        ],
+        "pdf_link": "",
+        "arxiv_link": "",
+        "github_link": "",
+        "project_link": "https://arxiv.org/abs/2104.00249",
+        "source_code_link": "",
+        "paper_link": "https://arxiv.org/abs/2104.00249"
+      },
+      "content": {
+        "problem": "",
+        "solve": "",
+        "expermental_result": ""
+      },
+      "added_at": "2026-12-22T08:28:05.625Z"
+    },
+    {
       "id": "cvl-publications-deep-learning-algorithms-for-detecting-and-visualising-intussusception-on-plain-abdominal-radiography-in-children-a-retrospective-multicenter-study",
       "key": "cvl-publications-deep-learning-algorithms-for-detecting-and-visualising-intussusception-on-plain-abdominal-radiography-in-children-a-retrospective-multicenter-study",
       "category": "industrial_and_medical_ai",
@@ -3241,6 +3331,36 @@
         "solve": "",
         "expermental_result": ""
       }
+    },
+    {
+      "id": "sheet-diverse-and-admissible-trajectory-forecasting-through-multimodal-context-understanding",
+      "key": "sheet-diverse-and-admissible-trajectory-forecasting-through-multimodal-context-understanding",
+      "category": "computer_vision_and_learning_algorithms",
+      "status": "published",
+      "title": "Diverse and Admissible Trajectory Forecasting through Multimodal Context Understanding",
+      "summary": "ECCV 2020 publication from BOM Lab.",
+      "featured": false,
+      "research_meta": {
+        "author": "Seong Hyeon Park, Gyubok Lee, Manoj Bhat, Jimin Seo, Minseok Kang, Jonathan Francis, Ashwin R. Jadhav, Paul Pu Liang, Louis-Philippe Morency",
+        "published_place": "ECCV 2020",
+        "published_date": "2020-01-01",
+        "keywords": [],
+        "labs": [
+          "BOM Lab"
+        ],
+        "pdf_link": "",
+        "arxiv_link": "",
+        "github_link": "",
+        "project_link": "https://arxiv.org/abs/2003.03212",
+        "source_code_link": "",
+        "paper_link": "https://arxiv.org/abs/2003.03212"
+      },
+      "content": {
+        "problem": "",
+        "solve": "",
+        "expermental_result": ""
+      },
+      "added_at": "2026-12-22T08:28:05.625Z"
     },
     {
       "id": "sheet-generalized-convolutional-forest-networks-for-domain-generalization-and-visual-recognition",

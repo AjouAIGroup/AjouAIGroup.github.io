@@ -18,6 +18,48 @@
   },
   "items": [
     {
+      "id": "publication-sheet-conact-contact-as-action-for-multi-fingered-robot-hand-policies-from-human-videos",
+      "type": "paper_accepted",
+      "title": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
+      "summary": "ICLR 2027 publication from BOM Lab.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "related_person": "Beomjun Kim, Seunghoon Sim, Seungjun Moon, Seong Hyeon Park §, Jinwoo Shin §",
+      "venue": "ICLR 2027",
+      "external_url": "",
+      "internal_slug": "publication-sheet-conact-contact-as-action-for-multi-fingered-robot-hand-policies-from-human-videos",
+      "is_external": false,
+      "featured": false,
+      "publication_id": "sheet-conact-contact-as-action-for-multi-fingered-robot-hand-policies-from-human-videos",
+      "publication_title": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
+      "publication_query": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
+      "generated_from": "publications-auto",
+      "publication_ids": [
+        "sheet-conact-contact-as-action-for-multi-fingered-robot-hand-policies-from-human-videos"
+      ]
+    },
+    {
+      "id": "publication-sheet-forge3d-faithful-observation-grounded-3d-mesh-generation-via-latent-forcing",
+      "type": "paper_accepted",
+      "title": "FORGE3D: Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
+      "summary": "ICLR 2027 publication from BOM Lab.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "related_person": "Jonghoon Lee, Byungwoo Jeon, Doosan Baek, Jinil Kim, Seong Hyeon Park §, Jinwoo Shin §",
+      "venue": "ICLR 2027",
+      "external_url": "",
+      "internal_slug": "publication-sheet-forge3d-faithful-observation-grounded-3d-mesh-generation-via-latent-forcing",
+      "is_external": false,
+      "featured": false,
+      "publication_id": "sheet-forge3d-faithful-observation-grounded-3d-mesh-generation-via-latent-forcing",
+      "publication_title": "FORGE3D: Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
+      "publication_query": "FORGE3D: Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
+      "generated_from": "publications-auto",
+      "publication_ids": [
+        "sheet-forge3d-faithful-observation-grounded-3d-mesh-generation-via-latent-forcing"
+      ]
+    },
+    {
       "id": "publication-sheet-knowledge-distillation-with-lightweight-peer-branches-for-learning-diverse-representations",
       "type": "paper_accepted",
       "title": "Knowledge distillation with lightweight peer branches for learning diverse representations",

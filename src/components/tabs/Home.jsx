@@ -74,8 +74,8 @@ function Home() {
     const orderedResearchAreas = useShuffledOrder(HOME_RESEARCH_AREAS);
     const publicationSnapshot = useMemo(() => getPublicationYearSnapshot(), []);
     const latestPublications = useMemo(
-        () => getLatestPublications(8, { year: publicationSnapshot.year }),
-        [publicationSnapshot.year],
+        () => getLatestPublications(8, { years: publicationSnapshot.years }),
+        [publicationSnapshot.years],
     );
 
     const moveRail = (targetRef, direction) => {
@@ -184,7 +184,7 @@ function Home() {
                         AAIG research output
                     </p>
                     <h2 id="home-publication-snapshot-title">
-                        Highlight Papers {publicationSnapshot.year}
+                        Highlight Papers {publicationSnapshot.yearLabel}
                     </h2>
                     <p>
                         A quick view of regular conference papers currently
@@ -204,7 +204,7 @@ function Home() {
                     {publicationSnapshot.venues.length ? (
                         <ul
                             className="home-publication-snapshot__venues"
-                            aria-label={`${publicationSnapshot.year} regular conference paper counts by venue`}>
+                            aria-label={`${publicationSnapshot.yearLabel} regular conference paper counts by venue`}>
                             {publicationSnapshot.venues.map(
                                 ({ venue, count }) => (
                                     <li key={venue}>

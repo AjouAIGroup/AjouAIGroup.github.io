@@ -1,4 +1,5 @@
 import au from "../assets/flags/au.svg";
+import br from "../assets/flags/br.svg";
 import ca from "../assets/flags/ca.svg";
 import cn from "../assets/flags/cn.svg";
 import fr from "../assets/flags/fr.svg";
@@ -11,6 +12,7 @@ import jp from "../assets/flags/jp.svg";
 import kr from "../assets/flags/kr.svg";
 import ma from "../assets/flags/ma.svg";
 import mo from "../assets/flags/mo.svg";
+import mx from "../assets/flags/mx.svg";
 import nl from "../assets/flags/nl.svg";
 import nz from "../assets/flags/nz.svg";
 import se from "../assets/flags/se.svg";
@@ -31,6 +33,8 @@ const COUNTRY_FLAGS = [
     { name: "Australia", src: au },
     { name: "New Zealand", src: nz },
     { name: "Canada", src: ca },
+    { name: "Brazil", src: br },
+    { name: "Mexico", src: mx },
     { name: "Sweden", src: se },
     { name: "France", src: fr },
     { name: "Greece", src: gr },

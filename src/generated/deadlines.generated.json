@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "MMAI Lab conference deadlines",
-    "updated_at": "2026-09-21T00:00:00.000Z",
+    "updated_at": "2026-12-28T11:00:00.000Z",
     "display_timezone": "Asia/Seoul",
     "area_order": [
       "computer-vision",
@@ -28,13 +28,13 @@
       "cfp_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
       "status": "verified",
       "event": {
-        "dates": "June 20-25, 2027",
+        "dates": "June 20-24, 2027",
         "location": "Seattle, Washington, USA",
         "venue": "Venue TBA",
         "source_url": "https://cvpr.thecvf.com/Conferences/2027",
         "status": "official",
         "start_date": "2027-06-20",
-        "end_date": "2027-06-25"
+        "end_date": "2027-06-24"
       },
       "milestones": [
         {
@@ -96,7 +96,8 @@
           "kind": "rebuttal",
           "deadline_at": "2027-02-01T23:59:00-12:00",
           "timezone_label": "AoE",
-          "status": "verified"
+          "status": "verified",
+          "time_stated": false
         },
         {
           "id": "decision",
@@ -112,7 +113,7 @@
           }
         }
       ],
-      "source_checked_at": "2026-09-29T20:00:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "Paper Registration Deadline"
     },
     {
@@ -122,20 +123,109 @@
       "areas": [
         "computer-vision"
       ],
-      "official_url": "https://iccv.thecvf.com/",
-      "cfp_url": "https://iccv.thecvf.com/",
-      "status": "needs_review",
+      "official_url": "https://iccv.thecvf.com/Conferences/2027",
+      "cfp_url": "https://iccv.thecvf.com/Conferences/2027/Dates",
+      "status": "verified",
       "event": {
-        "dates": "October 2-8, 2027",
+        "dates": "October 3-7, 2027",
         "location": "Hong Kong",
         "venue": "Hong Kong Convention and Expo Center",
-        "source_url": "https://iccv.thecvf.com/Conferences/2027",
+        "source_url": "https://iccv.thecvf.com/Conferences/2027/Dates",
         "status": "official",
-        "start_date": "2027-10-02",
-        "end_date": "2027-10-08"
+        "start_date": "2027-10-03",
+        "end_date": "2027-10-07"
       },
-      "milestones": [],
-      "source_checked_at": "2026-09-29T20:00:00+09:00"
+      "milestones": [
+        {
+          "id": "registration",
+          "label": "Paper enrollment deadline",
+          "short_label": "Enrollment",
+          "kind": "registration",
+          "deadline_at": "2027-03-04T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "match": "Paper Enrollment Deadline\\s+([A-Za-z]+\\s+\\d{1,2}\\s+'\\d{2})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "paper",
+          "label": "Paper submission deadline",
+          "short_label": "Paper",
+          "kind": "paper",
+          "deadline_at": "2027-03-11T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "match": "(?<!Demo )(?<!Proposal )Submission Deadline\\s+([A-Za-z]+\\s+\\d{1,2}\\s+'\\d{2})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "supplementary",
+          "label": "Supplementary materials deadline",
+          "short_label": "Supplementary",
+          "kind": "supplementary",
+          "deadline_at": "2027-03-18T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "match": "Supplementary Materials Deadline\\s+([A-Za-z]+\\s+\\d{1,2}\\s+'\\d{2})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "reviews",
+          "label": "Reviews released",
+          "short_label": "Reviews",
+          "kind": "review",
+          "deadline_at": "2027-05-05T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "match": "Reviews Released\\s+([A-Za-z]+\\s+\\d{1,2}\\s+'\\d{2})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "rebuttal",
+          "label": "Rebuttal period (May 5-12)",
+          "short_label": "Rebuttal",
+          "kind": "rebuttal",
+          "deadline_at": "2027-05-12T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified"
+        },
+        {
+          "id": "decision",
+          "label": "Final decisions",
+          "short_label": "Decision",
+          "kind": "notification",
+          "deadline_at": "2027-06-09T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "match": "Final Decisions\\s+([A-Za-z]+\\s+\\d{1,2}\\s+'\\d{2})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "camera-ready",
+          "label": "Camera-ready deadline",
+          "short_label": "Camera-ready",
+          "kind": "camera-ready",
+          "deadline_at": "2027-07-09T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "match": "Camera-Ready Deadline\\s+([A-Za-z]+\\s+\\d{1,2}\\s+'\\d{2})",
+            "timezone": "AoE"
+          }
+        }
+      ],
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
+      "source_evidence": "Paper Enrollment Deadline"
     },
     {
       "id": "eccv",
@@ -334,67 +424,24 @@
       "areas": [
         "computer-vision"
       ],
-      "official_url": "https://bmvc2026.bmva.org/",
-      "cfp_url": "https://bmvc2026.bmva.org/dates/",
-      "status": "verified",
+      "official_url": "https://bmvc2027.bmva.org/",
+      "cfp_url": "https://bmvc2027.bmva.org/",
+      "status": "awaiting_cfp",
       "event": {
-        "dates": "November 23-26, 2026",
-        "location": "Lancaster, United Kingdom",
-        "venue": "Lancaster Town Hall",
-        "source_url": "https://bmvc2026.bmva.org/",
+        "dates": "September 13-16, 2027",
+        "location": "Bath, United Kingdom",
+        "venue": "Venue TBA",
+        "source_url": "https://bmvc2027.bmva.org/",
         "status": "official",
-        "start_date": "2026-11-23",
-        "end_date": "2026-11-26"
+        "start_date": "2027-09-13",
+        "end_date": "2027-09-16"
       },
-      "milestones": [
-        {
-          "id": "abstract",
-          "label": "Abstract submission deadline",
-          "short_label": "Abstract",
-          "kind": "abstract",
-          "deadline_at": "2026-05-22T23:59:00-12:00",
-          "timezone_label": "AoE",
-          "status": "verified"
-        },
-        {
-          "id": "paper",
-          "label": "Paper and supplementary submission deadline",
-          "short_label": "Paper",
-          "kind": "paper",
-          "deadline_at": "2026-05-29T23:59:00-12:00",
-          "timezone_label": "AoE",
-          "status": "verified"
-        },
-        {
-          "id": "rebuttal",
-          "label": "Rebuttal ends (opens July 3 with reviews)",
-          "short_label": "Rebuttal",
-          "kind": "rebuttal",
-          "deadline_at": "2026-07-10T23:59:00-12:00",
-          "timezone_label": "AoE",
-          "status": "verified"
-        },
-        {
-          "id": "decision",
-          "label": "Author notifications",
-          "short_label": "Decision",
-          "kind": "notification",
-          "deadline_at": "2026-08-07T23:59:00-12:00",
-          "timezone_label": "AoE",
-          "status": "verified"
-        },
-        {
-          "id": "camera-ready",
-          "label": "Camera-ready deadline",
-          "short_label": "Camera-ready",
-          "kind": "camera-ready",
-          "deadline_at": "2026-08-28T23:59:00-12:00",
-          "timezone_label": "AoE",
-          "status": "verified"
-        }
-      ],
-      "source_checked_at": "2026-09-29T18:00:00+09:00",
-      "source_evidence": "Paper Submission Deadline"
+      "milestones": [],
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
+      "source_evidence": "Conference Starts",
+      "past_notifications": {
+        "2026": "2026-08-07"
+      }
     },
     {
       "id": "accv",
@@ -585,23 +632,19 @@
       "areas": [
         "computer-vision"
       ],
-      "official_url": "https://conferences.miccai.org/",
-      "cfp_url": "https://conferences.miccai.org/2026/en/IMPORTANT-DATES.html",
+      "official_url": "https://conferences.miccai.org/2027/en/default.asp",
+      "cfp_url": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
       "status": "verified",
-      "source_checked_at": "2026-09-29T20:00:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "Main Conference Paper Submission",
-      "next_cfp": {
-        "cycle": "MICCAI 2027",
-        "expected_window": "September 27-October 1, 2027 in Auckland; deadlines not announced"
-      },
       "event": {
-        "dates": "September 27-October 1, 2026",
-        "location": "Strasbourg, France",
-        "venue": "Strasbourg Convention Center",
-        "source_url": "https://conferences.miccai.org/2026/en/default.asp",
+        "dates": "September 27-October 1, 2027",
+        "location": "Auckland, New Zealand",
+        "venue": "New Zealand International Convention Centre",
+        "source_url": "https://conferences.miccai.org/2027/en/default.asp",
         "status": "official",
-        "start_date": "2026-09-27",
-        "end_date": "2026-10-01"
+        "start_date": "2027-09-27",
+        "end_date": "2027-10-01"
       },
       "milestones": [
         {
@@ -609,24 +652,24 @@
           "label": "Paper abstract registration",
           "short_label": "Abstract",
           "kind": "abstract",
-          "deadline_at": "2026-02-12T23:59:00-08:00",
+          "deadline_at": "2027-02-11T23:59:00-08:00",
           "timezone_label": "Pacific Time (PT)",
           "status": "verified",
           "source_parser": {
-            "match": "Paper Abstract Registration.{0,120}?([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4}),\\s+23:59 Pacific Time",
+            "match": "([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4}),\\s+23:59 Pacific Standard Time \\(PST\\).{0,90}?Paper Abstract Registration",
             "timezone": "America/Los_Angeles"
           }
         },
         {
           "id": "paper",
-          "label": "Paper submission deadline",
+          "label": "Paper submission, including supplementary material",
           "short_label": "Paper",
           "kind": "paper",
-          "deadline_at": "2026-02-26T23:59:00-08:00",
+          "deadline_at": "2027-02-25T23:59:00-08:00",
           "timezone_label": "Pacific Time (PT)",
           "status": "verified",
           "source_parser": {
-            "match": "Main Conference Paper Submission.{0,120}?([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4}),\\s+23:59 Pacific Time",
+            "match": "([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4}),\\s+23:59 Pacific Standard Time \\(PST\\).{0,90}?Main Conference Paper Submission",
             "timezone": "America/Los_Angeles"
           }
         },
@@ -635,17 +678,17 @@
           "label": "Early acceptance and reviews released",
           "short_label": "Reviews",
           "kind": "review",
-          "deadline_at": "2026-05-07T23:59:00-07:00",
+          "deadline_at": "2027-05-06T23:59:00-07:00",
           "timezone_label": "Pacific Time (PT)",
           "status": "verified"
         },
         {
           "id": "rebuttal",
-          "label": "Rebuttal period (May 8-14)",
+          "label": "Rebuttal period (May 7-13)",
           "short_label": "Rebuttal",
           "kind": "rebuttal",
-          "deadline_at": "2026-05-14T23:59:00-07:00",
-          "timezone_label": "Pacific Time (PT)",
+          "deadline_at": "2027-05-13T23:59:00-07:00",
+          "timezone_label": "Not announced",
           "status": "verified",
           "time_stated": false
         },
@@ -654,8 +697,8 @@
           "label": "Camera-ready for early-accepted papers",
           "short_label": "Camera-ready (early)",
           "kind": "camera-ready",
-          "deadline_at": "2026-05-25T23:59:00-07:00",
-          "timezone_label": "Pacific Time (PT)",
+          "deadline_at": "2027-05-24T23:59:00-07:00",
+          "timezone_label": "Not announced",
           "status": "verified",
           "time_stated": false
         },
@@ -664,7 +707,7 @@
           "label": "Notification of paper decisions",
           "short_label": "Decision",
           "kind": "notification",
-          "deadline_at": "2026-06-12T23:59:00-07:00",
+          "deadline_at": "2027-06-11T23:59:00-07:00",
           "timezone_label": "Pacific Time (PT)",
           "status": "verified"
         },
@@ -673,12 +716,15 @@
           "label": "Camera-ready for all other papers",
           "short_label": "Camera-ready",
           "kind": "camera-ready",
-          "deadline_at": "2026-06-26T23:59:00-07:00",
-          "timezone_label": "Pacific Time (PT)",
+          "deadline_at": "2027-06-25T23:59:00-07:00",
+          "timezone_label": "Not announced",
           "status": "verified",
           "time_stated": false
         }
-      ]
+      ],
+      "past_notifications": {
+        "2026": "2026-06-12"
+      }
     },
     {
       "id": "neurips",
@@ -782,7 +828,11 @@
           "timezone_label": "Coordinated Universal Time (UTC)",
           "status": "verified"
         }
-      ]
+      ],
+      "next_cfp": {
+        "cycle": "NeurIPS 2027",
+        "expected_window": "Europe; dates not announced"
+      }
     },
     {
       "id": "icml",
@@ -791,17 +841,17 @@
       "areas": [
         "machine-learning"
       ],
-      "official_url": "https://icml.cc/Conferences/2026",
-      "cfp_url": "https://icml.cc/Conferences/2026/Dates",
+      "official_url": "https://icml.cc/Conferences/2027",
+      "cfp_url": "https://icml.cc/Conferences/2027/Dates",
       "status": "verified",
       "event": {
-        "dates": "July 6-11, 2026",
-        "location": "Seoul, South Korea",
-        "venue": "COEX Convention & Exhibition Center",
-        "source_url": "https://icml.cc/",
+        "dates": "July 31 - August 6, 2027",
+        "location": "Rio de Janeiro, Brazil",
+        "venue": "Riocentro",
+        "source_url": "https://icml.cc/Conferences/2027",
         "status": "official",
-        "start_date": "2026-07-06",
-        "end_date": "2026-07-11"
+        "start_date": "2027-07-31",
+        "end_date": "2027-08-06"
       },
       "milestones": [
         {
@@ -809,61 +859,60 @@
           "label": "Abstract submission deadline",
           "short_label": "Abstract",
           "kind": "abstract",
-          "deadline_at": "2026-01-23T23:59:00-12:00",
+          "deadline_at": "2027-01-14T23:59:00-12:00",
           "timezone_label": "AoE",
-          "status": "verified"
+          "status": "verified",
+          "source_parser": {
+            "match": "Abstract Submission Deadline\\s+([A-Za-z]+\\s+\\d{1,2}\\s+'\\d{2})",
+            "timezone": "AoE"
+          }
         },
         {
           "id": "paper",
           "label": "Full paper submission deadline",
           "short_label": "Paper",
           "kind": "paper",
-          "deadline_at": "2026-01-28T23:59:00-12:00",
+          "deadline_at": "2027-01-22T23:59:00-12:00",
           "timezone_label": "AoE",
-          "status": "verified"
+          "status": "verified",
+          "source_parser": {
+            "match": "Full Paper Submission Deadline\\s+([A-Za-z]+\\s+\\d{1,2}\\s+'\\d{2})",
+            "timezone": "AoE"
+          }
         },
         {
-          "id": "reviews",
-          "label": "Reviews released",
-          "short_label": "Reviews",
+          "id": "first-stage",
+          "label": "First-stage rejection notification",
+          "short_label": "First stage",
           "kind": "review",
-          "deadline_at": "2026-03-24T23:59:00-12:00",
-          "timezone_label": "AoE",
-          "status": "verified"
-        },
-        {
-          "id": "author-response",
-          "label": "Author response deadline",
-          "short_label": "Response",
-          "kind": "rebuttal",
-          "deadline_at": "2026-03-30T23:59:00-12:00",
-          "timezone_label": "AoE",
-          "status": "verified"
-        },
-        {
-          "id": "discussion",
-          "label": "Author-reviewer discussion ends",
-          "short_label": "Discussion",
-          "kind": "rebuttal",
-          "deadline_at": "2026-04-07T23:59:00-12:00",
-          "timezone_label": "AoE",
-          "status": "verified"
+          "deadline_at": "2027-02-23T23:59:00-12:00",
+          "timezone_label": "Not announced",
+          "status": "verified",
+          "source_parser": {
+            "match": "First-Stage Rejection Notification\\s+([A-Za-z]+\\s+\\d{1,2}\\s+'\\d{2})",
+            "timezone": "AoE"
+          },
+          "time_stated": false
         },
         {
           "id": "decision",
-          "label": "Author notification",
+          "label": "Author notification (final decisions)",
           "short_label": "Decision",
           "kind": "notification",
-          "deadline_at": "2026-04-30T23:59:00-12:00",
-          "timezone_label": "AoE",
-          "status": "verified"
+          "deadline_at": "2027-05-03T23:59:00-12:00",
+          "timezone_label": "Not announced",
+          "status": "verified",
+          "source_parser": {
+            "match": "Author Notification \\(Final Decisions\\)\\s+([A-Za-z]+\\s+\\d{1,2}\\s+'\\d{2})",
+            "timezone": "AoE"
+          },
+          "time_stated": false
         }
       ],
-      "source_checked_at": "2026-09-29T20:00:00+09:00",
-      "source_evidence": "Author Notification",
-      "next_cfp": {
-        "cycle": "ICML 2027",
-        "expected_window": "South America; dates not announced"
+      "source_checked_at": "2026-12-28T19:00:00+09:00",
+      "source_evidence": "Full Paper Submission Deadline",
+      "past_notifications": {
+        "2026": "2026-04-30"
       }
     },
     {
@@ -878,12 +927,12 @@
       "official_url": "https://iclr.cc/",
       "cfp_url": "https://iclr.cc/Conferences/2027/AuthorGuidelines",
       "status": "verified",
-      "source_checked_at": "2026-09-29T20:00:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "full paper submission deadline",
       "event": {
         "dates": "April 26-30, 2027",
-        "location": "California, USA",
-        "venue": "Venue TBA",
+        "location": "San Francisco, California, USA",
+        "venue": "Moscone Center",
         "source_url": "https://iclr.cc/Conferences/2027",
         "status": "official",
         "start_date": "2027-04-26",
@@ -960,7 +1009,7 @@
       "official_url": "https://aaai.org/conference/aaai/aaai-27/",
       "cfp_url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
       "status": "verified",
-      "source_checked_at": "2026-09-29T20:00:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "Full papers due",
       "event": {
         "dates": "February 16-23, 2027",
@@ -1023,10 +1072,10 @@
         },
         {
           "id": "author-feedback",
-          "label": "Author feedback window (October 19-25)",
+          "label": "Author feedback window (October 24-31)",
           "short_label": "Author feedback",
           "kind": "rebuttal",
-          "deadline_at": "2026-10-25T23:59:00-12:00",
+          "deadline_at": "2026-10-31T23:59:00-12:00",
           "timezone_label": "AoE",
           "status": "verified",
           "time_stated": false
@@ -1133,7 +1182,7 @@
           "short_label": "Decision",
           "kind": "notification",
           "deadline_at": "2027-01-20T23:59:00-12:00",
-          "timezone_label": "AoE",
+          "timezone_label": "Not announced",
           "status": "verified",
           "source_parser": {
             "match": "Paper Decision Notifications\\s+([A-Za-z]+\\s+\\d{1,2}\\s+'\\d{2})",
@@ -1142,7 +1191,7 @@
           "time_stated": false
         }
       ],
-      "source_checked_at": "2026-09-29T20:00:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "Full Paper Submission Deadline"
     },
     {
@@ -1152,17 +1201,17 @@
       "areas": [
         "machine-learning"
       ],
-      "official_url": "https://www.auai.org/uai2026/",
-      "cfp_url": "https://www.auai.org/uai2026/important_dates.php",
+      "official_url": "https://www.auai.org/uai2027/",
+      "cfp_url": "https://www.auai.org/uai2027/important_dates",
       "status": "verified",
       "event": {
-        "dates": "August 17-21, 2026",
-        "location": "Amsterdam, Netherlands",
-        "venue": "KIT Events",
-        "source_url": "https://www.auai.org/uai2026/",
+        "dates": "August 16-20, 2027",
+        "location": "Toronto, Canada",
+        "venue": "The Carlu",
+        "source_url": "https://www.auai.org/uai2027/",
         "status": "official",
-        "start_date": "2026-08-17",
-        "end_date": "2026-08-21"
+        "start_date": "2027-08-16",
+        "end_date": "2027-08-20"
       },
       "milestones": [
         {
@@ -1170,7 +1219,7 @@
           "label": "Paper submission, including supplementary material",
           "short_label": "Paper",
           "kind": "paper",
-          "deadline_at": "2026-02-25T23:59:00-12:00",
+          "deadline_at": "2027-02-26T23:59:00-12:00",
           "timezone_label": "AoE",
           "status": "verified"
         },
@@ -1179,16 +1228,16 @@
           "label": "Reviews released",
           "short_label": "Reviews",
           "kind": "review",
-          "deadline_at": "2026-04-23T23:59:00-12:00",
+          "deadline_at": "2027-04-23T23:59:00-12:00",
           "timezone_label": "AoE",
           "status": "verified"
         },
         {
           "id": "discussion",
-          "label": "Author response and discussion (April 23-May 2)",
+          "label": "Author response and discussion (April 23-May 7)",
           "short_label": "Discussion",
           "kind": "rebuttal",
-          "deadline_at": "2026-05-02T23:59:00-12:00",
+          "deadline_at": "2027-05-07T23:59:00-12:00",
           "timezone_label": "AoE",
           "status": "verified"
         },
@@ -1197,7 +1246,7 @@
           "label": "Author notification",
           "short_label": "Decision",
           "kind": "notification",
-          "deadline_at": "2026-06-01T23:59:00-12:00",
+          "deadline_at": "2027-06-01T23:59:00-12:00",
           "timezone_label": "AoE",
           "status": "verified"
         },
@@ -1206,17 +1255,16 @@
           "label": "Camera-ready deadline",
           "short_label": "Camera-ready",
           "kind": "camera-ready",
-          "deadline_at": "2026-07-08T23:59:00-12:00",
+          "deadline_at": "2027-07-08T23:59:00-12:00",
           "timezone_label": "AoE",
           "status": "verified"
         }
       ],
-      "source_evidence": "Anywhere on Earth",
-      "next_cfp": {
-        "cycle": "UAI 2027",
-        "expected_window": "not announced"
-      },
-      "source_checked_at": "2026-09-29T20:00:00+09:00"
+      "source_evidence": "Paper submission deadline",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
+      "past_notifications": {
+        "2026": "2026-06-01"
+      }
     },
     {
       "id": "kdd",
@@ -1228,12 +1276,8 @@
       "official_url": "https://kdd2027.kdd.org/",
       "cfp_url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
       "status": "verified",
-      "source_checked_at": "2026-09-29T20:00:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "The important dates for the KDD 2027 First Cycle are",
-      "next_cfp": {
-        "cycle": "KDD 2027 second cycle",
-        "expected_window": "February 2027; exact date pending"
-      },
       "event": {
         "dates": "August 1-5, 2027",
         "location": "San Jose, California, USA",
@@ -1253,7 +1297,7 @@
           "timezone_label": "Anywhere on Earth (AoE)",
           "status": "verified",
           "source_parser": {
-            "match": "Abstract Deadline:\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "match": "First Cycle are:.{0,400}?Abstract Deadline:\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s+\\d{4})",
             "timezone": "AoE",
             "time": "23:59"
           }
@@ -1267,7 +1311,7 @@
           "timezone_label": "Anywhere on Earth (AoE)",
           "status": "verified",
           "source_parser": {
-            "match": "Paper Deadline:\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "match": "First Cycle are:.{0,400}?Paper Deadline:\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s+\\d{4})",
             "timezone": "AoE",
             "time": "23:59"
           }
@@ -1281,7 +1325,7 @@
           "timezone_label": "Anywhere on Earth (AoE)",
           "status": "verified",
           "source_parser": {
-            "match": "Author Rebuttal Period:\\s*[A-Z][a-z]+\\s+\\d{1,2}\\s*[-–]\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "match": "First Cycle are:.{0,400}?Author Rebuttal Period:\\s*[A-Z][a-z]+\\s+\\d{1,2}\\s*[-–]\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s+\\d{4})",
             "timezone": "AoE",
             "time": "23:59"
           }
@@ -1295,9 +1339,74 @@
           "timezone_label": "Anywhere on Earth (AoE)",
           "status": "verified",
           "source_parser": {
-            "match": "Notification:\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "match": "First Cycle are:.{0,400}?Notification:\\s*([A-Z][a-z]+\\s+\\d{1,2},\\s+\\d{4})",
             "timezone": "AoE",
             "time": "23:59"
+          }
+        },
+        {
+          "id": "cycle2-abstract",
+          "label": "Second cycle abstract deadline",
+          "short_label": "2nd abstract",
+          "kind": "abstract",
+          "deadline_at": "2027-01-18T23:59:00-12:00",
+          "timezone_label": "Anywhere on Earth (AoE)",
+          "status": "verified",
+          "source_parser": {
+            "match": "Second Cycle are:.{0,400}?Abstract Deadline:\\s*([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "cycle2-paper",
+          "label": "Second cycle paper deadline",
+          "short_label": "2nd paper",
+          "kind": "paper",
+          "deadline_at": "2027-01-25T23:59:00-12:00",
+          "timezone_label": "Anywhere on Earth (AoE)",
+          "status": "verified",
+          "source_parser": {
+            "match": "Second Cycle are:.{0,400}?Paper Deadline:\\s*([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "cycle2-rebuttal",
+          "label": "Second cycle rebuttal period (March 22-April 4)",
+          "short_label": "2nd rebuttal",
+          "kind": "rebuttal",
+          "deadline_at": "2027-04-04T23:59:00-12:00",
+          "timezone_label": "Anywhere on Earth (AoE)",
+          "status": "verified",
+          "source_parser": {
+            "match": "Second Cycle are:.{0,400}?Author Rebuttal Period:\\s*[A-Z][a-z]+\\s+\\d{1,2}\\s*[-–]\\s*([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "cycle2-notification",
+          "label": "Second cycle decision notification",
+          "short_label": "2nd decision",
+          "kind": "notification",
+          "deadline_at": "2027-05-03T23:59:00-12:00",
+          "timezone_label": "Anywhere on Earth (AoE)",
+          "status": "verified",
+          "source_parser": {
+            "match": "Second Cycle are:.{0,400}?Notification:\\s*([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "cycle2-camera-ready",
+          "label": "Second cycle camera-ready deadline",
+          "short_label": "2nd camera-ready",
+          "kind": "camera-ready",
+          "deadline_at": "2027-05-17T23:59:00-12:00",
+          "timezone_label": "Anywhere on Earth (AoE)",
+          "status": "verified",
+          "source_parser": {
+            "match": "Second Cycle are:.{0,400}?Camera-ready:\\s*([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
           }
         }
       ]
@@ -1312,7 +1421,7 @@
       "official_url": "https://www.pakdd2027.org/",
       "cfp_url": "https://www.pakdd2027.org/pages/calls/research",
       "status": "verified",
-      "source_checked_at": "2026-09-21T00:00:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "All deadlines are 23:59 Anywhere on Earth (AoE)",
       "event": {
         "dates": "June 29 - July 2, 2027",
@@ -1326,10 +1435,10 @@
       "milestones": [
         {
           "id": "paper",
-          "label": "Research track submission deadline",
+          "label": "Research track submission deadline (extended)",
           "short_label": "Paper",
           "kind": "paper",
-          "deadline_at": "2026-11-20T23:59:00-12:00",
+          "deadline_at": "2026-12-04T23:59:00-12:00",
           "timezone_label": "Anywhere on Earth (AoE)",
           "status": "verified"
         },
@@ -1338,7 +1447,7 @@
           "label": "Acceptance notification",
           "short_label": "Decision",
           "kind": "notification",
-          "deadline_at": "2027-02-26T23:59:00-12:00",
+          "deadline_at": "2027-03-12T23:59:00-12:00",
           "timezone_label": "Anywhere on Earth (AoE)",
           "status": "verified"
         },
@@ -1445,7 +1554,7 @@
       "event": {
         "dates": "August 17-22, 2027",
         "location": "Kyoto, Japan",
-        "venue": "Venue TBA",
+        "venue": "Kyoto International Conference Center",
         "source_url": "https://2027.aclweb.org/",
         "status": "official",
         "start_date": "2027-08-17",
@@ -1464,9 +1573,80 @@
             "match": "ARR submission deadline \\(long (?:&|&amp;) short papers\\)[^A-Za-z]{0,20}([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
             "timezone": "AoE"
           }
+        },
+        {
+          "id": "reviewer-registration",
+          "label": "Reviewer registration for all authors",
+          "short_label": "Reviewer reg.",
+          "kind": "registration",
+          "deadline_at": "2027-01-06T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "match": "Reviewer registration deadline for ALL authors\\s+([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "author-response",
+          "label": "Author response period (February 14-18)",
+          "short_label": "Response",
+          "kind": "rebuttal",
+          "deadline_at": "2027-02-18T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified"
+        },
+        {
+          "id": "meta-reviews",
+          "label": "ARR reviews and meta-reviews available",
+          "short_label": "Meta-reviews",
+          "kind": "review",
+          "deadline_at": "2027-03-09T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "time_stated": false
+        },
+        {
+          "id": "commitment",
+          "label": "ACL commitment deadline",
+          "short_label": "Commitment",
+          "kind": "paper",
+          "deadline_at": "2027-03-15T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "match": "Commitment deadline for ACL 2027\\s+([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "decision",
+          "label": "Notification of acceptance",
+          "short_label": "Decision",
+          "kind": "notification",
+          "deadline_at": "2027-05-07T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "match": "Notification of acceptance \\(long (?:&|&amp;) short papers\\)\\s+([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
+          }
+        },
+        {
+          "id": "camera-ready",
+          "label": "Camera-ready deadline",
+          "short_label": "Camera-ready",
+          "kind": "camera-ready",
+          "deadline_at": "2027-05-21T23:59:00-12:00",
+          "timezone_label": "AoE",
+          "status": "verified",
+          "source_parser": {
+            "match": "Camera-ready deadline\\s+([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
+          }
         }
       ],
-      "source_checked_at": "2026-09-29T18:00:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "ARR submission deadline"
     },
     {
@@ -1476,19 +1656,19 @@
       "areas": [
         "llm-nlp"
       ],
-      "official_url": "https://2026.emnlp.org/",
-      "cfp_url": "https://2026.emnlp.org/calls/main_conference_papers/",
+      "official_url": "https://2027.emnlp.org/",
+      "cfp_url": "https://2027.emnlp.org/",
       "status": "verified",
-      "source_checked_at": "2026-09-29T20:00:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "ARR submission deadline",
       "event": {
-        "dates": "October 24-29, 2026",
-        "location": "Budapest, Hungary",
-        "venue": "HUNGEXPO Budapest Congress & Exhibition Center",
-        "source_url": "https://2026.emnlp.org/venue/",
+        "dates": "November 2-7, 2027",
+        "location": "Riviera Maya, Mexico",
+        "venue": "Barceló Maya Riviera",
+        "source_url": "https://2027.emnlp.org/",
         "status": "official",
-        "start_date": "2026-10-24",
-        "end_date": "2026-10-29"
+        "start_date": "2027-11-02",
+        "end_date": "2027-11-07"
       },
       "milestones": [
         {
@@ -1496,82 +1676,19 @@
           "label": "ARR submission deadline",
           "short_label": "ARR submission",
           "kind": "paper",
-          "deadline_at": "2026-05-25T23:59:00-12:00",
-          "timezone_label": "Anywhere on Earth (AoE)",
+          "deadline_at": "2027-04-05T23:59:00-12:00",
+          "timezone_label": "Not announced",
           "status": "verified",
           "source_parser": {
-            "match": "ARR submission deadline \\(long &amp; short papers\\)\\s+([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "match": "ARR submission deadline \\(long (?:&|&amp;) short papers\\)\\s+([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
             "timezone": "AoE"
-          }
-        },
-        {
-          "id": "reviewer-registration",
-          "label": "Reviewer registration for all authors",
-          "short_label": "Reviewer reg.",
-          "kind": "registration",
-          "deadline_at": "2026-05-27T23:59:00-12:00",
-          "timezone_label": "Anywhere on Earth (AoE)",
-          "status": "verified"
-        },
-        {
-          "id": "author-response",
-          "label": "Author response and discussion (July 7-13)",
-          "short_label": "Response",
-          "kind": "rebuttal",
-          "deadline_at": "2026-07-13T23:59:00-12:00",
-          "timezone_label": "Anywhere on Earth (AoE)",
-          "status": "verified"
-        },
-        {
-          "id": "meta-reviews",
-          "label": "Meta-reviews released",
-          "short_label": "Meta-reviews",
-          "kind": "review",
-          "deadline_at": "2026-07-30T23:59:00-12:00",
-          "timezone_label": "Anywhere on Earth (AoE)",
-          "status": "verified",
+          },
           "time_stated": false
-        },
-        {
-          "id": "commitment",
-          "label": "EMNLP commitment deadline",
-          "short_label": "Commitment",
-          "kind": "paper",
-          "deadline_at": "2026-08-02T23:59:00-12:00",
-          "timezone_label": "Anywhere on Earth (AoE)",
-          "status": "verified",
-          "source_parser": {
-            "match": "EMNLP commitment deadline\\s+([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
-            "timezone": "AoE"
-          }
-        },
-        {
-          "id": "decision",
-          "label": "Notification of acceptance",
-          "short_label": "Decision",
-          "kind": "notification",
-          "deadline_at": "2026-08-20T23:59:00-12:00",
-          "timezone_label": "Anywhere on Earth (AoE)",
-          "status": "verified",
-          "source_parser": {
-            "match": "Notification of acceptance \\(long &amp; short papers\\)\\s+([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
-            "timezone": "AoE"
-          }
-        },
-        {
-          "id": "camera-ready",
-          "label": "Camera-ready papers due",
-          "short_label": "Camera-ready",
-          "kind": "camera-ready",
-          "deadline_at": "2026-08-30T23:59:00-12:00",
-          "timezone_label": "Anywhere on Earth (AoE)",
-          "status": "verified",
-          "source_parser": {
-            "match": "Camera-ready papers due \\(long &amp; short\\)\\s+([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
-            "timezone": "AoE"
-          }
         }
-      ]
+      ],
+      "past_notifications": {
+        "2026": "2026-08-20"
+      }
     },
     {
       "id": "naacl",
@@ -2001,16 +2118,16 @@
         "llm-nlp"
       ],
       "official_url": "https://www.conll.org/",
-      "cfp_url": "https://www.conll.org/",
+      "cfp_url": "https://www.conll.org/2027",
       "status": "verified",
       "event": {
-        "dates": "July 3-4, 2026",
-        "location": "San Diego, California, USA",
+        "dates": "August 18-19, 2027",
+        "location": "Kyoto, Japan",
         "venue": "Venue TBA",
-        "source_url": "https://www.conll.org/2026",
+        "source_url": "https://www.conll.org/2027",
         "status": "official",
-        "start_date": "2026-07-03",
-        "end_date": "2026-07-04"
+        "start_date": "2027-08-18",
+        "end_date": "2027-08-19"
       },
       "milestones": [
         {
@@ -2018,35 +2135,46 @@
           "label": "Submission deadline (archival and non-archival)",
           "short_label": "Paper",
           "kind": "paper",
-          "deadline_at": "2026-02-19T23:59:00-12:00",
+          "deadline_at": "2027-03-18T23:59:00-12:00",
           "timezone_label": "AoE",
-          "status": "verified"
+          "status": "verified",
+          "source_parser": {
+            "match": "Submission deadline \\(archival and non-archival\\):\\s*([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
+          }
         },
         {
           "id": "decision",
           "label": "Notification of acceptance",
           "short_label": "Decision",
           "kind": "notification",
-          "deadline_at": "2026-04-21T23:59:00-12:00",
+          "deadline_at": "2027-05-20T23:59:00-12:00",
           "timezone_label": "AoE",
-          "status": "verified"
+          "status": "verified",
+          "source_parser": {
+            "match": "Notification of acceptance:\\s*([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
+          }
         },
         {
           "id": "camera-ready",
           "label": "Camera-ready papers due",
           "short_label": "Camera-ready",
           "kind": "camera-ready",
-          "deadline_at": "2026-05-18T23:59:00-12:00",
+          "deadline_at": "2027-06-12T23:59:00-12:00",
           "timezone_label": "AoE",
-          "status": "verified"
+          "status": "verified",
+          "source_parser": {
+            "match": "Camera-ready papers due:\\s*([A-Za-z]+\\s+\\d{1,2},\\s+\\d{4})",
+            "timezone": "AoE"
+          }
         }
       ],
-      "source_evidence": "CoNLL",
-      "next_cfp": {
-        "cycle": "CoNLL 2027",
-        "expected_window": "not announced"
-      },
-      "source_checked_at": "2026-09-29T20:00:00+09:00"
+      "source_evidence": "CoNLL 2027 takes place in",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
+      "past_notifications": {
+        "2026": "2026-04-21"
+      }
     },
     {
       "id": "icra",
@@ -2058,7 +2186,7 @@
       "official_url": "https://2027.ieee-icra.org/",
       "cfp_url": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
       "status": "verified",
-      "source_checked_at": "2026-09-29T20:00:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "Paper submission deadline",
       "event": {
         "dates": "May 24-28, 2027",
@@ -2094,7 +2222,7 @@
           "short_label": "Decision",
           "kind": "notification",
           "deadline_at": "2027-01-31T23:59:00-08:00",
-          "timezone_label": "Pacific Time (PT)",
+          "timezone_label": "Not announced",
           "status": "verified",
           "time_stated": false
         }
@@ -2110,15 +2238,15 @@
       "official_url": "https://2027.ieee-iros.org/",
       "cfp_url": "https://www.ieee-ras.org/event/2027-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-70525/",
       "status": "verified",
-      "source_checked_at": "2026-09-29T20:00:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "Paper submission deadline: IROS",
       "event": {
-        "dates": "September 26-October 1, 2027",
+        "dates": "September 27-October 1, 2027",
         "location": "Florence, Italy",
         "venue": "Fortezza da Basso",
         "source_url": "https://www.ieee-ras.org/event/2027-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-70525/",
         "status": "official",
-        "start_date": "2027-09-26",
+        "start_date": "2027-09-27",
         "end_date": "2027-10-01"
       },
       "milestones": [
@@ -2128,7 +2256,7 @@
           "short_label": "Paper",
           "kind": "paper",
           "deadline_at": "2027-03-01T23:59:00-05:00",
-          "timezone_label": "Eastern Time (ET)",
+          "timezone_label": "Not announced",
           "status": "verified",
           "source_parser": {
             "match": "([A-Z][a-z]{2}\\s+\\d{1,2},\\s+\\d{4}).{0,220}?Paper submission deadline: IROS",
@@ -2148,12 +2276,12 @@
       "official_url": "https://roboticsconference.org/",
       "cfp_url": "https://roboticsconference.org/information/cfp/",
       "status": "verified",
-      "source_checked_at": "2026-09-29T17:40:00+09:00",
+      "source_checked_at": "2026-12-28T20:00:00+09:00",
       "source_evidence": "Extended Abstract submission deadline",
       "event": {
         "dates": "July 6-11, 2027",
         "location": "Athens, Greece",
-        "venue": "Venue TBA",
+        "venue": "Megaron Athens International Conference Centre",
         "source_url": "https://roboticsconference.org/",
         "status": "official",
         "start_date": "2027-07-06",
@@ -2281,7 +2409,7 @@
       "source_evidence": "Submission Deadline",
       "next_cfp": {
         "cycle": "CoRL 2027",
-        "expected_window": "early 2027; official announcement pending"
+        "expected_window": "Paris, France; dates not announced"
       },
       "event": {
         "dates": "November 9-12, 2026",

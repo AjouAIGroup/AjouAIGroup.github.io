@@ -2,6 +2,7 @@ import MmaiLogo from "../assets/images/laboratories/mmai-logo.webp";
 import HeiLogo from "../assets/images/laboratories/hei-logo.png";
 import IknowLogo from "../assets/images/laboratories/iknow-logo.png";
 import LamdaLogo from "../assets/images/laboratories/lamda-logo.png";
+import BomLogo from "../assets/images/laboratories/bom-logo.svg";
 import VisionLearningImage from "../assets/images/research_areas/aaig-vision-learning.webp";
 import SpeechGenerativeImage from "../assets/images/research_areas/aaig-speech-generative.webp";
 import EmbodiedIntelligenceImage from "../assets/images/research_areas/aaig-embodied-intelligence.webp";
@@ -261,6 +262,10 @@ export const LABORATORIES = [
             "Motion Estimation",
         ],
         href: "https://bom.ajou.ac.kr/",
+        logo: BomLogo,
+        logoAlt: "BOM Lab logo",
+        logoWidth: 420,
+        logoHeight: 90,
         researchTitle: "Robot Learning & 3D Vision",
         researchSummary:
             "Dexterous robot hands, 3D and 4D reconstruction, and point tracking and forecasting in video.",

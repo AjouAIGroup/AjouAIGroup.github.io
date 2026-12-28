@@ -520,6 +520,8 @@ const parseSailPublications = (html, source) => {
 // and the venue in an italic <span>, written as "Full Name (ABBR)". The
 // parentheses are dropped rather than stripped with their content, so both
 // the full name and the abbreviation are there for the venue aliases.
+// Author marks (* equal contribution, § equal advising) are separate
+// elements, so they are joined back to the name they follow.
 // Preprints have no venue and are skipped, as for the other labs.
 const parseBomPublications = (html, source) => {
     const years = [...String(html).matchAll(/<h2\b[^>]*>\s*(20\d{2})\s*<\/h2>/gi)];
@@ -531,7 +533,7 @@ const parseBomPublications = (html, source) => {
             const body = match[1];
             const title = htmlToText(body.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/i)?.[1] ?? "");
             const authors = htmlToText(body.match(/<p\b[^>]*>([\s\S]*?)<\/p>/i)?.[1] ?? "")
-                .replace(/\s*\*/g, "")
+                .replace(/\s+([*§])/g, "$1")
                 .replace(/\s+,/g, ",");
             const venue = htmlToText(
                 body.match(/<span\b[^>]*class=["'][^"']*\bitalic\b[^"']*["'][^>]*>([\s\S]*?)<\/span>/i)?.[1] ?? "",

@@ -226,11 +226,11 @@ export const getPublicationYears = () =>
 
 // Newly added publications lead, most recent first; the rest follow in
 // publication-date order. Many lab sites list only a year, so the date alone
-// cannot tell which paper is new. With a year, only that year's papers count:
-// an old paper added to the archive today is not news.
-export const getLatestPublications = (limit = 3, { year } = {}) => {
+// cannot tell which paper is new. With years, only papers from those years
+// count: an old paper added to the archive today is not news.
+export const getLatestPublications = (limit = 3, { years } = {}) => {
     const publications = getAllPublications().filter(
-        (item) => !year || getPublicationYear(item) === String(year),
+        (item) => !years || years.includes(getPublicationYear(item)),
     );
     const added = publications
         .filter((item) => normalizeText(item.added_at))
@@ -336,11 +336,27 @@ const isSummaryEligiblePublication = (publication) => {
     return SUMMARY_REGULAR_CONFERENCE_VENUES.has(venue.toLowerCase());
 };
 
-export const getPublicationYearSnapshot = (year = new Date().getFullYear()) => {
-    const targetYear = String(year);
+// The home page covers the two most recent publication years. Papers accepted
+// for next year's venues appear as soon as they are listed, and the previous
+// year stays when the calendar turns, before the new year has many papers. A
+// year further ahead than next year is taken as a typing error and ignored.
+export const getRecentPublicationYears = (
+    currentYear = new Date().getFullYear(),
+) => {
+    const hasNextYear = getAllPublications().some(
+        (item) => getPublicationYear(item) === String(currentYear + 1),
+    );
+    const latestYear = hasNextYear ? currentYear + 1 : currentYear;
+
+    return [String(latestYear - 1), String(latestYear)];
+};
+
+export const getPublicationYearSnapshot = (
+    years = getRecentPublicationYears(),
+) => {
     const publications = getAllPublications().filter(
         (item) =>
-            item.research_meta.published_date.startsWith(targetYear) &&
+            years.includes(getPublicationYear(item)) &&
             isSummaryEligiblePublication(item),
     );
     const venueCounts = new Map();
@@ -351,7 +367,8 @@ export const getPublicationYearSnapshot = (year = new Date().getFullYear()) => {
     });
 
     return {
-        year: targetYear,
+        years,
+        yearLabel: years.join("–"),
         total: publications.length,
         venues: Array.from(venueCounts, ([venue, count]) => ({
             venue,

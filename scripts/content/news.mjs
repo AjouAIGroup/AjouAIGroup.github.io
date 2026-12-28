@@ -53,9 +53,16 @@ const loadAcceptanceDates = async () => {
             .map((milestone) => milestone.deadline_at.slice(0, 10))
             .sort()[0];
         const name = String(venue.name ?? "").replace(/\s+20\d{2}$/, "");
-        return years && notification && name
-            ? [{ name, year: years.at(-1), date: notification }]
-            : [];
+        if (!name) return [];
+        // The calendar holds one edition per venue. When it moves to the next
+        // one, past_notifications keeps the earlier acceptance dates, so news
+        // about those papers stays where it was.
+        const past = Object.entries(venue.past_notifications ?? {}).map(
+            ([year, date]) => ({ name, year, date }),
+        );
+        return years && notification
+            ? [{ name, year: years.at(-1), date: notification }, ...past]
+            : past;
     });
 };
 

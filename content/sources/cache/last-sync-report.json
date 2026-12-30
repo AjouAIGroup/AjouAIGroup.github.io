@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "generated_at": "2026-12-30T10:56:33.404Z",
+    "registry": "content/sources/labs.json"
+  },
+  "sources": [
+    {
+      "id": "cvl-publications",
+      "state": "updated",
+      "count": 24,
+      "fingerprint": "28e902787c733084"
+    },
+    {
+      "id": "cvl-news",
+      "state": "updated",
+      "count": 46,
+      "fingerprint": "7cc1fa1d089e22fc"
+    },
+    {
+      "id": "hei-publications",
+      "state": "updated",
+      "count": 14,
+      "fingerprint": "2ab3107e177ae5b3"
+    },
+    {
+      "id": "iknow-publications",
+      "state": "updated",
+      "count": 40,
+      "fingerprint": "8ff740e85f8202c6"
+    },
+    {
+      "id": "sail-publications",
+      "state": "updated",
+      "count": 34,
+      "fingerprint": "bea7804443a12159"
+    },
+    {
+      "id": "sail-news",
+      "state": "disabled",
+      "message": "The public Google Sites page has no dated news archive. Add a dated feed or archive URL before enabling."
+    },
+    {
+      "id": "lamda-publications",
+      "state": "updated",
+      "count": 8,
+      "fingerprint": "420777410c825501"
+    },
+    {
+      "id": "lamda-news",
+      "state": "updated",
+      "count": 5,
+      "fingerprint": "a8023ff1fe690381"
+    },
+    {
+      "id": "bom-publications",
+      "state": "updated",
+      "count": 12,
+      "fingerprint": "3dbeb8d48786b47b"
+    },
+    {
+      "id": "bom-news",
+      "state": "updated",
+      "count": 7,
+      "fingerprint": "b2ee07206b8269fc"
+    }
+  ]
+}

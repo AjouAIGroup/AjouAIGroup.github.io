@@ -3,7 +3,7 @@
     "schema_version": "1.0",
     "source": "google-sheets",
     "source_url": "https://docs.google.com/spreadsheets/d/1PRm4WZoLHfLwasA2GI3XbuZhO-Qnm8HNAfeRhdZzwCE/edit?usp=sharing",
-    "synced_at": "2026-12-22T08:48:31.083Z"
+    "synced_at": "2027-01-02T09:01:18.435Z"
   },
   "items": [
     {
@@ -909,7 +909,7 @@
       "summary": "NeurIPS 2026 publication from BOM Lab.",
       "featured": false,
       "research_meta": {
-        "author": "Jonghoon Lee, Seong Hyeon Park, Byungwoo Jeon, Minha Lee, Jinwoo Shin",
+        "author": "Jonghoon Lee*, Seong Hyeon Park*, Byungwoo Jeon, Minha Lee, Jinwoo Shin",
         "published_place": "NeurIPS 2026",
         "published_date": "2026-01-01",
         "keywords": [],
@@ -2394,7 +2394,7 @@
       "summary": "CVPR Workshop 2024 publication from BOM Lab.",
       "featured": false,
       "research_meta": {
-        "author": "Subin Kim, Seong Hyeon Park, Sihyun Yu, Kihyuk Sohn, Jinwoo Shin",
+        "author": "Subin Kim*, Seong Hyeon Park*, Sihyun Yu, Kihyuk Sohn, Jinwoo Shin",
         "published_place": "CVPR Workshop 2024",
         "published_date": "2024-01-01",
         "keywords": [],
@@ -2783,7 +2783,7 @@
       "summary": "CVPR 2023 publication from BOM Lab.",
       "featured": false,
       "research_meta": {
-        "author": "Sukmin Yun, Seong Hyeon Park, Paul Hongsuck Seo, Jinwoo Shin",
+        "author": "Sukmin Yun*, Seong Hyeon Park*, Paul Hongsuck Seo, Jinwoo Shin",
         "published_place": "CVPR 2023",
         "published_date": "2023-01-01",
         "keywords": [],
@@ -3532,15 +3532,15 @@
       }
     },
     {
-      "id": "sheet-diverse-and-admissible-trajectory-forecasting-through-multimodal-context-understanding",
-      "key": "sheet-diverse-and-admissible-trajectory-forecasting-through-multimodal-context-understanding",
+      "id": "sheet-diverse-and-admissible-trajectory-prediction-through-multimodal-context-understanding",
+      "key": "sheet-diverse-and-admissible-trajectory-prediction-through-multimodal-context-understanding",
       "category": "computer_vision_and_learning_algorithms",
       "status": "published",
-      "title": "Diverse and Admissible Trajectory Forecasting through Multimodal Context Understanding",
+      "title": "Diverse and Admissible Trajectory Prediction through Multimodal Context Understanding",
       "summary": "ECCV 2020 publication from BOM Lab.",
       "featured": false,
       "research_meta": {
-        "author": "Seong Hyeon Park, Gyubok Lee, Manoj Bhat, Jimin Seo, Minseok Kang, Jonathan Francis, Ashwin R. Jadhav, Paul Pu Liang, Louis-Philippe Morency",
+        "author": "Seong Hyeon Park, Gyubok Lee, Jimin Seo, Manoj Bhat, Minseok Kang, Jonathan Francis, Ashwin Jadhav, Paul Pu Liang, Louis-Philippe Morency",
         "published_place": "ECCV 2020",
         "published_date": "2020-01-01",
         "keywords": [],
@@ -3550,16 +3550,16 @@
         "pdf_link": "",
         "arxiv_link": "",
         "github_link": "",
-        "project_link": "https://arxiv.org/abs/2003.03212",
+        "project_link": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1322_ECCV_2020_paper.php",
         "source_code_link": "",
-        "paper_link": "https://arxiv.org/abs/2003.03212"
+        "paper_link": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1322_ECCV_2020_paper.php"
       },
       "content": {
         "problem": "",
         "solve": "",
         "expermental_result": ""
       },
-      "added_at": "2026-12-22T08:28:05.625Z"
+      "added_at": "2027-01-02T09:01:18.432Z"
     },
     {
       "id": "sheet-generalized-convolutional-forest-networks-for-domain-generalization-and-visual-recognition",
